@@ -1,0 +1,6560 @@
+{
+  "manifestVersion": 1,
+  "type": "declarative",
+  "id": "m-kepler.material-icons",
+  "name": "Material File Icons for Winc",
+  "version": "1.0.0",
+  "winc": ">=0.4.0",
+  "license": "MIT",
+  "categories": [
+    "themes"
+  ],
+  "description": "An unofficial port of Material Icon Theme for Winc. Matches files by name and extension using a static set of SVG icons.",
+  "contributes": {
+    "fileIcons": [
+      {
+        "icon": "icons/slint.svg",
+        "extensions": [
+          "60",
+          "slint"
+        ]
+      },
+      {
+        "icon": "icons/html.svg",
+        "extensions": [
+          "htm",
+          "xhtml",
+          "html_vm",
+          "asp",
+          "html",
+          "aspx",
+          "jshtm",
+          "rhtml",
+          "shtml",
+          "volt",
+          "xht"
+        ]
+      },
+      {
+        "icon": "icons/pug.svg",
+        "extensions": [
+          "jade",
+          "pug"
+        ],
+        "fileNames": [
+          ".pug-lintrc",
+          ".pug-lintrc.js",
+          ".pug-lintrc.json"
+        ]
+      },
+      {
+        "icon": "icons/markdown.svg",
+        "extensions": [
+          "md",
+          "markdown",
+          "rst",
+          "copilotmd",
+          "litcoffee",
+          "markdn",
+          "mdown",
+          "mdtext",
+          "mdtxt",
+          "mdwn",
+          "mkd",
+          "mkdn",
+          "ronn",
+          "workbook"
+        ]
+      },
+      {
+        "icon": "icons/blink_light.svg",
+        "extensions": [
+          "blink"
+        ]
+      },
+      {
+        "icon": "icons/css.svg",
+        "extensions": [
+          "css"
+        ]
+      },
+      {
+        "icon": "icons/sass.svg",
+        "extensions": [
+          "scss",
+          "sass"
+        ]
+      },
+      {
+        "icon": "icons/less.svg",
+        "extensions": [
+          "less"
+        ]
+      },
+      {
+        "icon": "icons/json.svg",
+        "extensions": [
+          "json",
+          "jsonc",
+          "tsbuildinfo",
+          "json5",
+          "jsonl",
+          "ndjson",
+          "geojson",
+          "har",
+          "jsonld",
+          "webmanifest",
+          "ts.map"
+        ],
+        "fileNames": [
+          ".jscsrc",
+          ".jshintrc",
+          "composer.lock",
+          ".jsbeautifyrc",
+          ".esformatter",
+          "cdp.pid",
+          ".whitesource"
+        ]
+      },
+      {
+        "icon": "icons/json_schema.svg",
+        "extensions": [
+          "schema.json"
+        ]
+      },
+      {
+        "icon": "icons/hjson.svg",
+        "extensions": [
+          "hjson"
+        ]
+      },
+      {
+        "icon": "icons/jinja_light.svg",
+        "extensions": [
+          "jinja",
+          "jinja2",
+          "j2",
+          "jinja-html"
+        ]
+      },
+      {
+        "icon": "icons/proto.svg",
+        "extensions": [
+          "proto"
+        ]
+      },
+      {
+        "icon": "icons/prompt.svg",
+        "extensions": [
+          "prompt.md",
+          "prompts.md"
+        ]
+      },
+      {
+        "icon": "icons/sublime.svg",
+        "extensions": [
+          "sublime-project",
+          "sublime-workspace"
+        ]
+      },
+      {
+        "icon": "icons/simulink.svg",
+        "extensions": [
+          "slx"
+        ]
+      },
+      {
+        "icon": "icons/quarto.svg",
+        "extensions": [
+          "qmd"
+        ]
+      },
+      {
+        "icon": "icons/twine.svg",
+        "extensions": [
+          "tw",
+          "twee"
+        ]
+      },
+      {
+        "icon": "icons/yaml.svg",
+        "extensions": [
+          "yml.dist",
+          "yaml.dist",
+          "yaml-tmlanguage",
+          "yaml",
+          "yml",
+          "cff",
+          "eyaml",
+          "eyml",
+          "winget",
+          "yaml-tmpreferences",
+          "yaml-tmtheme"
+        ]
+      },
+      {
+        "icon": "icons/xml.svg",
+        "extensions": [
+          "xml",
+          "plist",
+          "xsd",
+          "dtd",
+          "xsl",
+          "xslt",
+          "resx",
+          "iml",
+          "xquery",
+          "tmlanguage",
+          "manifest",
+          "project",
+          "xml.dist",
+          "xml.dist.sample",
+          "dmn",
+          "jrxml",
+          "xmp",
+          "ascx",
+          "atom",
+          "axaml",
+          "axml",
+          "bpmn",
+          "csl",
+          "csproj.user",
+          "dita",
+          "ditamap",
+          "dtml",
+          "ent",
+          "fxml",
+          "isml",
+          "jmx",
+          "launch",
+          "menu",
+          "opml",
+          "owl",
+          "proj",
+          "publishsettings",
+          "pubxml",
+          "pubxml.user",
+          "rdf",
+          "rng",
+          "rss",
+          "shproj",
+          "storyboard",
+          "targets",
+          "tld",
+          "tmx",
+          "vbproj",
+          "vbproj.user",
+          "wsdl",
+          "wxi",
+          "wxl",
+          "wxs",
+          "xbl",
+          "xib",
+          "xliff",
+          "xoml",
+          "xpdl",
+          "xul"
+        ],
+        "fileNames": [
+          ".htaccess"
+        ]
+      },
+      {
+        "icon": "icons/toml_light.svg",
+        "extensions": [
+          "toml",
+          "tosd"
+        ]
+      },
+      {
+        "icon": "icons/toon.svg",
+        "extensions": [
+          "toon"
+        ]
+      },
+      {
+        "icon": "icons/image.svg",
+        "extensions": [
+          "png",
+          "jpeg",
+          "jpg",
+          "gif",
+          "ico",
+          "tif",
+          "tiff",
+          "ami",
+          "apx",
+          "avif",
+          "bmp",
+          "bpg",
+          "brk",
+          "cur",
+          "dds",
+          "exr",
+          "fpx",
+          "gbr",
+          "img",
+          "jbig2",
+          "jb2",
+          "jng",
+          "jxl",
+          "jxr",
+          "pgf",
+          "pic",
+          "raw",
+          "webp",
+          "eps",
+          "afphoto",
+          "ase",
+          "aseprite",
+          "clip",
+          "cpt",
+          "heif",
+          "heic",
+          "kra",
+          "mdp",
+          "ora",
+          "pdn",
+          "reb",
+          "sai",
+          "tga",
+          "xcf",
+          "jfif",
+          "ppm",
+          "pbm",
+          "pgm",
+          "pnm",
+          "icns",
+          "3fr",
+          "ari",
+          "arw",
+          "bay",
+          "braw",
+          "crw",
+          "cr2",
+          "cr3",
+          "cap",
+          "data",
+          "dcs",
+          "dcr",
+          "dng",
+          "drf",
+          "eip",
+          "erf",
+          "fff",
+          "gpr",
+          "iiq",
+          "k25",
+          "kdc",
+          "mdc",
+          "mef",
+          "mos",
+          "mrw",
+          "nef",
+          "nrw",
+          "obm",
+          "orf",
+          "pef",
+          "ptx",
+          "pxn",
+          "r3d",
+          "raf",
+          "rwl",
+          "rw2",
+          "rwz",
+          "sr2",
+          "srf",
+          "srw",
+          "x3f",
+          "ktx",
+          "ktx2"
+        ]
+      },
+      {
+        "icon": "icons/palette.svg",
+        "extensions": [
+          "pal",
+          "gpl",
+          "act"
+        ]
+      },
+      {
+        "icon": "icons/javascript.svg",
+        "extensions": [
+          "esx",
+          "mjs",
+          "js",
+          "cjs",
+          "es6",
+          "pac"
+        ],
+        "fileNames": [
+          "jakefile"
+        ]
+      },
+      {
+        "icon": "icons/react.svg",
+        "extensions": [
+          "jsx"
+        ]
+      },
+      {
+        "icon": "icons/react_ts.svg",
+        "extensions": [
+          "tsx"
+        ]
+      },
+      {
+        "icon": "icons/routing.svg",
+        "extensions": [
+          "routing.ts",
+          "routing.tsx",
+          "routing.js",
+          "routing.jsx",
+          "route.ts",
+          "route.tsx",
+          "route.js",
+          "route.jsx",
+          "routes.ts",
+          "routes.tsx",
+          "routes.js",
+          "routes.jsx"
+        ],
+        "fileNames": [
+          "router.js",
+          "router.jsx",
+          "router.ts",
+          "router.tsx",
+          "route.js",
+          "route.jsx",
+          "route.ts",
+          "route.tsx",
+          "routes.js",
+          "routes.jsx",
+          "routes.ts",
+          "routes.tsx"
+        ]
+      },
+      {
+        "icon": "icons/settings.svg",
+        "extensions": [
+          "ini",
+          "dlc",
+          "config",
+          "conf",
+          "properties",
+          "prop",
+          "settings",
+          "option",
+          "props",
+          "prefs",
+          "sln.dotsettings",
+          "sln.dotsettings.user",
+          "cfg",
+          "cnf",
+          "tool-versions",
+          "directory",
+          "mak",
+          "npmrc",
+          "repo"
+        ],
+        "fileNames": [
+          ".jshintignore",
+          ".buildignore",
+          ".mrconfig",
+          ".yardopts",
+          "manifest.mf",
+          ".clang-format",
+          ".clang-format-ignore",
+          ".clang-tidy",
+          ".conf",
+          "compile_flags.txt"
+        ]
+      },
+      {
+        "icon": "icons/typescript.svg",
+        "extensions": [
+          "ts",
+          "cts",
+          "mts"
+        ]
+      },
+      {
+        "icon": "icons/typescript-def.svg",
+        "extensions": [
+          "d.ts",
+          "d.cts",
+          "d.mts",
+          "d.ets"
+        ]
+      },
+      {
+        "icon": "icons/markdoc.svg",
+        "extensions": [
+          "mdoc",
+          "markdoc",
+          "markdoc.md"
+        ]
+      },
+      {
+        "icon": "icons/markojs.svg",
+        "extensions": [
+          "marko"
+        ]
+      },
+      {
+        "icon": "icons/astro.svg",
+        "extensions": [
+          "astro"
+        ]
+      },
+      {
+        "icon": "icons/pdf.svg",
+        "extensions": [
+          "pdf"
+        ]
+      },
+      {
+        "icon": "icons/table.svg",
+        "extensions": [
+          "xlsx",
+          "xlsm",
+          "xls",
+          "csv",
+          "tsv",
+          "psv",
+          "ods"
+        ]
+      },
+      {
+        "icon": "icons/vscode.svg",
+        "extensions": [
+          "vscodeignore",
+          "vsixmanifest",
+          "vsix",
+          "code-workplace",
+          "code-workspace",
+          "code-profile",
+          "code-snippets"
+        ]
+      },
+      {
+        "icon": "icons/visualstudio.svg",
+        "extensions": [
+          "csproj",
+          "ruleset",
+          "sln",
+          "slnf",
+          "slnx",
+          "suo",
+          "vb",
+          "vbs",
+          "vcxitems",
+          "vcxitems.filters",
+          "vcxproj",
+          "vcxproj.filters",
+          "wixproj",
+          "bas",
+          "vba"
+        ],
+        "fileNames": [
+          ".vsconfig"
+        ]
+      },
+      {
+        "icon": "icons/varnish.svg",
+        "extensions": [
+          "vcl"
+        ]
+      },
+      {
+        "icon": "icons/database.svg",
+        "extensions": [
+          "pdb",
+          "sql",
+          "sqlnb",
+          "pks",
+          "pkb",
+          "accdb",
+          "mdb",
+          "sqlite",
+          "sqlite3",
+          "pgsql",
+          "postgres",
+          "plpgsql",
+          "psql",
+          "db",
+          "db3",
+          "dblite",
+          "dblite3",
+          "debugsymbols",
+          "odb",
+          "accde",
+          "adp",
+          "bak",
+          "bdb",
+          "dbf",
+          "fdb",
+          "feather",
+          "gdb",
+          "ibd",
+          "mdf",
+          "mde",
+          "myd",
+          "myi",
+          "ndf",
+          "orc",
+          "parquet",
+          "sdf",
+          "ldf",
+          "frm",
+          "kdbx",
+          "dsql"
+        ]
+      },
+      {
+        "icon": "icons/kusto.svg",
+        "extensions": [
+          "kql"
+        ]
+      },
+      {
+        "icon": "icons/csharp.svg",
+        "extensions": [
+          "cs",
+          "csx",
+          "csharp"
+        ]
+      },
+      {
+        "icon": "icons/qsharp.svg",
+        "extensions": [
+          "qs"
+        ]
+      },
+      {
+        "icon": "icons/zip.svg",
+        "extensions": [
+          "zip",
+          "z",
+          "tar",
+          "gz",
+          "xz",
+          "lz",
+          "liz",
+          "lzma",
+          "lzma2",
+          "lz4",
+          "lz5",
+          "lzh",
+          "lha",
+          "br",
+          "bz2",
+          "bzip2",
+          "gzip",
+          "brotli",
+          "7z",
+          "001",
+          "rar",
+          "far",
+          "tz",
+          "taz",
+          "tlz",
+          "txz",
+          "tgz",
+          "tpz",
+          "tbz",
+          "tbz2",
+          "zst",
+          "zstd",
+          "tzst",
+          "tzstd",
+          "cab",
+          "cpio",
+          "rpm",
+          "deb",
+          "arj",
+          "wim",
+          "swm",
+          "esd",
+          "fat",
+          "xar",
+          "ntfs",
+          "hfs",
+          "squashfs",
+          "apfs"
+        ]
+      },
+      {
+        "icon": "icons/vala.svg",
+        "extensions": [
+          "vala"
+        ]
+      },
+      {
+        "icon": "icons/zig.svg",
+        "extensions": [
+          "zig",
+          "zon"
+        ]
+      },
+      {
+        "icon": "icons/exe.svg",
+        "extensions": [
+          "exe",
+          "msi"
+        ]
+      },
+      {
+        "icon": "icons/hex.svg",
+        "extensions": [
+          "dat",
+          "bin",
+          "hex"
+        ]
+      },
+      {
+        "icon": "icons/java.svg",
+        "extensions": [
+          "java",
+          "jsp",
+          "jav"
+        ]
+      },
+      {
+        "icon": "icons/jar.svg",
+        "extensions": [
+          "jar"
+        ]
+      },
+      {
+        "icon": "icons/javaclass.svg",
+        "extensions": [
+          "class"
+        ]
+      },
+      {
+        "icon": "icons/c3.svg",
+        "extensions": [
+          "c3"
+        ]
+      },
+      {
+        "icon": "icons/c.svg",
+        "extensions": [
+          "c",
+          "i",
+          "mi"
+        ]
+      },
+      {
+        "icon": "icons/h.svg",
+        "extensions": [
+          "h"
+        ]
+      },
+      {
+        "icon": "icons/hip.svg",
+        "extensions": [
+          "hip"
+        ]
+      },
+      {
+        "icon": "icons/cpp.svg",
+        "extensions": [
+          "cc",
+          "cpp",
+          "cxx",
+          "c++",
+          "cp",
+          "mii",
+          "ii",
+          "cppm",
+          "c++m",
+          "ccm",
+          "cxxm",
+          "h.in",
+          "hpp.in",
+          "ipp",
+          "ixx",
+          "tpp",
+          "txx"
+        ]
+      },
+      {
+        "icon": "icons/hpp.svg",
+        "extensions": [
+          "hh",
+          "hpp",
+          "hxx",
+          "h++",
+          "hp",
+          "tcc",
+          "inl"
+        ]
+      },
+      {
+        "icon": "icons/objective-c.svg",
+        "extensions": [
+          "m"
+        ]
+      },
+      {
+        "icon": "icons/objective-cpp.svg",
+        "extensions": [
+          "mm"
+        ]
+      },
+      {
+        "icon": "icons/rc.svg",
+        "extensions": [
+          "rc"
+        ]
+      },
+      {
+        "icon": "icons/go.svg",
+        "extensions": [
+          "go"
+        ]
+      },
+      {
+        "icon": "icons/python.svg",
+        "extensions": [
+          "py",
+          "cpy",
+          "gyp",
+          "gypi",
+          "ipy",
+          "pyi",
+          "pyt",
+          "pyw",
+          "rpy"
+        ]
+      },
+      {
+        "icon": "icons/python-misc.svg",
+        "extensions": [
+          "pyc",
+          "whl",
+          "egg"
+        ],
+        "fileNames": [
+          "requirements.txt",
+          "pipfile",
+          ".python-version",
+          "manifest.in",
+          "pylintrc",
+          ".pylintrc",
+          "pyproject.toml",
+          "py.typed",
+          ".coveragerc",
+          ".coverage",
+          ".scrapy",
+          "celerybeat-schedule",
+          "celerybeat.pid",
+          "Pipfile"
+        ]
+      },
+      {
+        "icon": "icons/url.svg",
+        "extensions": [
+          "url"
+        ]
+      },
+      {
+        "icon": "icons/console.svg",
+        "extensions": [
+          "sh",
+          "ksh",
+          "csh",
+          "tcsh",
+          "zsh",
+          "bash",
+          "bat",
+          "cmd",
+          "awk",
+          "fish",
+          "exp",
+          "nu",
+          "xsh",
+          "bash_aliases",
+          "bash_login",
+          "bash_logout",
+          "bash_profile",
+          "bashrc",
+          "cshrc",
+          "ebuild",
+          "eclass",
+          "profile",
+          "tcshrc",
+          "xprofile",
+          "xsession",
+          "xsessionrc",
+          "yash_profile",
+          "yashrc",
+          "zlogin",
+          "zlogout",
+          "zprofile",
+          "zsh-theme",
+          "zshenv",
+          "zshrc"
+        ],
+        "fileNames": [
+          "commit-msg",
+          "pre-commit",
+          "pre-push",
+          "post-merge",
+          ".envrc",
+          ".hushlogin",
+          "APKBUILD",
+          "PKGBUILD",
+          "bashrc_Apple_Terminal",
+          "zlogin",
+          "zlogout",
+          "zprofile",
+          "zshenv",
+          "zshrc",
+          "zshrc_Apple_Terminal",
+          "apkbuild",
+          "pkgbuild",
+          "bashrc_apple_terminal",
+          "zshrc_apple_terminal"
+        ]
+      },
+      {
+        "icon": "icons/powershell.svg",
+        "extensions": [
+          "ps1",
+          "psm1",
+          "psd1",
+          "ps1xml",
+          "psc1",
+          "pssc",
+          "psrc"
+        ]
+      },
+      {
+        "icon": "icons/excalidraw.svg",
+        "extensions": [
+          "excalidraw",
+          "excalidraw.json",
+          "excalidraw.svg",
+          "excalidraw.png"
+        ],
+        "fileNames": [
+          "excalidraw",
+          "excalidraw.json",
+          "excalidraw.svg",
+          "excalidraw.png"
+        ]
+      },
+      {
+        "icon": "icons/gradle.svg",
+        "extensions": [
+          "gradle"
+        ],
+        "fileNames": [
+          "gradle.properties",
+          "gradlew",
+          "gradle-wrapper.properties",
+          "gradlew.bat"
+        ]
+      },
+      {
+        "icon": "icons/word.svg",
+        "extensions": [
+          "doc",
+          "docx",
+          "rtf",
+          "odt"
+        ]
+      },
+      {
+        "icon": "icons/certificate.svg",
+        "extensions": [
+          "cer",
+          "cert",
+          "crt"
+        ]
+      },
+      {
+        "icon": "icons/key.svg",
+        "extensions": [
+          "pub",
+          "key",
+          "pem",
+          "asc",
+          "gpg",
+          "passwd",
+          "shasum",
+          "sha256",
+          "sha256sum",
+          "sha256sums",
+          "secret"
+        ],
+        "fileNames": [
+          ".htpasswd",
+          "sha256sums",
+          ".secrets"
+        ]
+      },
+      {
+        "icon": "icons/font.svg",
+        "extensions": [
+          "woff",
+          "woff2",
+          "ttf",
+          "eot",
+          "suit",
+          "otf",
+          "bmap",
+          "fnt",
+          "odttf",
+          "ttc",
+          "font",
+          "fonts",
+          "sui",
+          "ntf",
+          "mrf"
+        ]
+      },
+      {
+        "icon": "icons/lib.svg",
+        "extensions": [
+          "lib",
+          "a"
+        ]
+      },
+      {
+        "icon": "icons/bibliography.svg",
+        "extensions": [
+          "bib",
+          "bbl",
+          "bcf",
+          "blg"
+        ]
+      },
+      {
+        "icon": "icons/bibtex-style.svg",
+        "extensions": [
+          "bst"
+        ]
+      },
+      {
+        "icon": "icons/dll.svg",
+        "extensions": [
+          "dll",
+          "ilk",
+          "so"
+        ]
+      },
+      {
+        "icon": "icons/ruby.svg",
+        "extensions": [
+          "rb",
+          "erb",
+          "rbs",
+          "gemspec",
+          "podspec",
+          "rake",
+          "rbi",
+          "rbx",
+          "rjs",
+          "ru"
+        ],
+        "fileNames": [
+          ".ruby-version",
+          "appraisals",
+          "berksfile",
+          "berksfile.lock",
+          "brewfile",
+          "capfile",
+          "cheffile",
+          "dangerfile",
+          "deliverfile",
+          "guardfile",
+          "gymfile",
+          "hobofile",
+          "matchfile",
+          "podfile",
+          "puppetfile",
+          "rakefile",
+          "rantfile",
+          "scanfile",
+          "snapfile",
+          "thorfile",
+          "Brewfile",
+          "Rakefile"
+        ]
+      },
+      {
+        "icon": "icons/fsharp.svg",
+        "extensions": [
+          "fs",
+          "fsx",
+          "fsi",
+          "fsproj",
+          "fsscript"
+        ]
+      },
+      {
+        "icon": "icons/swift.svg",
+        "extensions": [
+          "swift",
+          "xcplayground",
+          "swiftdeps",
+          "swiftdoc",
+          "swiftmodule",
+          "swiftsourceinfo"
+        ],
+        "fileNames": [
+          ".swift-format",
+          ".swift-version",
+          ".swiftformat",
+          ".xcode-version"
+        ]
+      },
+      {
+        "icon": "icons/arduino.svg",
+        "extensions": [
+          "ino"
+        ]
+      },
+      {
+        "icon": "icons/docker.svg",
+        "extensions": [
+          "dockerignore",
+          "dockerfile",
+          "docker-compose.yml",
+          "docker-compose.yaml",
+          "containerignore",
+          "containerfile",
+          "compose.yaml",
+          "compose.yml"
+        ],
+        "fileNames": [
+          "dockerfile",
+          "dockerfile.prod",
+          "dockerfile.production",
+          "dockerfile.alpha",
+          "dockerfile.beta",
+          "dockerfile.stage",
+          "dockerfile.staging",
+          "dockerfile.dev",
+          "dockerfile.development",
+          "dockerfile.local",
+          "dockerfile.test",
+          "dockerfile.testing",
+          "dockerfile.ci",
+          "dockerfile.web",
+          "dockerfile.windows",
+          "dockerfile.worker",
+          "docker-compose.yml",
+          "docker-compose.override.yml",
+          "docker-compose.prod.yml",
+          "docker-compose.production.yml",
+          "docker-compose.alpha.yml",
+          "docker-compose.beta.yml",
+          "docker-compose.stage.yml",
+          "docker-compose.staging.yml",
+          "docker-compose.dev.yml",
+          "docker-compose.development.yml",
+          "docker-compose.local.yml",
+          "docker-compose.test.yml",
+          "docker-compose.testing.yml",
+          "docker-compose.ci.yml",
+          "docker-compose.web.yml",
+          "docker-compose.worker.yml",
+          "docker-compose.yaml",
+          "docker-compose.override.yaml",
+          "docker-compose.prod.yaml",
+          "docker-compose.production.yaml",
+          "docker-compose.alpha.yaml",
+          "docker-compose.beta.yaml",
+          "docker-compose.stage.yaml",
+          "docker-compose.staging.yaml",
+          "docker-compose.dev.yaml",
+          "docker-compose.development.yaml",
+          "docker-compose.local.yaml",
+          "docker-compose.test.yaml",
+          "docker-compose.testing.yaml",
+          "docker-compose.ci.yaml",
+          "docker-compose.web.yaml",
+          "docker-compose.worker.yaml",
+          "containerfile",
+          "containerfile.prod",
+          "containerfile.production",
+          "containerfile.alpha",
+          "containerfile.beta",
+          "containerfile.stage",
+          "containerfile.staging",
+          "containerfile.dev",
+          "containerfile.development",
+          "containerfile.local",
+          "containerfile.test",
+          "containerfile.testing",
+          "containerfile.ci",
+          "containerfile.web",
+          "containerfile.worker",
+          "compose.yaml",
+          "compose.override.yaml",
+          "compose.prod.yaml",
+          "compose.production.yaml",
+          "compose.alpha.yaml",
+          "compose.beta.yaml",
+          "compose.stage.yaml",
+          "compose.staging.yaml",
+          "compose.dev.yaml",
+          "compose.development.yaml",
+          "compose.local.yaml",
+          "compose.test.yaml",
+          "compose.testing.yaml",
+          "compose.ci.yaml",
+          "compose.web.yaml",
+          "compose.worker.yaml",
+          "compose.yml",
+          "compose.override.yml",
+          "compose.prod.yml",
+          "compose.production.yml",
+          "compose.alpha.yml",
+          "compose.beta.yml",
+          "compose.stage.yml",
+          "compose.staging.yml",
+          "compose.dev.yml",
+          "compose.development.yml",
+          "compose.local.yml",
+          "compose.test.yml",
+          "compose.testing.yml",
+          "compose.ci.yml",
+          "compose.web.yml",
+          "compose.worker.yml",
+          "Dockerfile",
+          "Dockerfile.prod",
+          "Dockerfile.production",
+          "Dockerfile.alpha",
+          "Dockerfile.beta",
+          "Dockerfile.stage",
+          "Dockerfile.staging",
+          "Dockerfile.dev",
+          "Dockerfile.development",
+          "Dockerfile.local",
+          "Dockerfile.test",
+          "Dockerfile.testing",
+          "Dockerfile.ci",
+          "Dockerfile.web",
+          "Dockerfile.windows",
+          "Dockerfile.worker",
+          "Containerfile",
+          "Containerfile.prod",
+          "Containerfile.production",
+          "Containerfile.alpha",
+          "Containerfile.beta",
+          "Containerfile.stage",
+          "Containerfile.staging",
+          "Containerfile.dev",
+          "Containerfile.development",
+          "Containerfile.local",
+          "Containerfile.test",
+          "Containerfile.testing",
+          "Containerfile.ci",
+          "Containerfile.web",
+          "Containerfile.worker"
+        ]
+      },
+      {
+        "icon": "icons/tex.svg",
+        "extensions": [
+          "tex",
+          "ltx",
+          "cls",
+          "clo",
+          "latex",
+          "aux",
+          "tikz",
+          "synctex",
+          "synctex.gz"
+        ]
+      },
+      {
+        "icon": "icons/sty.svg",
+        "extensions": [
+          "sty"
+        ]
+      },
+      {
+        "icon": "icons/context.svg",
+        "extensions": [
+          "ctx"
+        ]
+      },
+      {
+        "icon": "icons/dtx.svg",
+        "extensions": [
+          "dtx"
+        ]
+      },
+      {
+        "icon": "icons/doctex-installer.svg",
+        "extensions": [
+          "ins"
+        ]
+      },
+      {
+        "icon": "icons/bbx.svg",
+        "extensions": [
+          "bbx"
+        ]
+      },
+      {
+        "icon": "icons/cbx.svg",
+        "extensions": [
+          "cbx"
+        ]
+      },
+      {
+        "icon": "icons/lbx.svg",
+        "extensions": [
+          "lbx"
+        ]
+      },
+      {
+        "icon": "icons/powerpoint.svg",
+        "extensions": [
+          "pptx",
+          "ppt",
+          "pptm",
+          "potx",
+          "potm",
+          "ppsx",
+          "ppsm",
+          "pps",
+          "ppam",
+          "ppa",
+          "odp"
+        ]
+      },
+      {
+        "icon": "icons/video.svg",
+        "extensions": [
+          "webm",
+          "mkv",
+          "flv",
+          "vob",
+          "ogv",
+          "ogg",
+          "gifv",
+          "avi",
+          "mov",
+          "qt",
+          "wmv",
+          "yuv",
+          "rm",
+          "rmvb",
+          "mp4",
+          "m4v",
+          "mpg",
+          "mp2",
+          "mpeg",
+          "mpe",
+          "mpv",
+          "m2v"
+        ]
+      },
+      {
+        "icon": "icons/virtual.svg",
+        "extensions": [
+          "vdi",
+          "vbox",
+          "vbox-prev"
+        ]
+      },
+      {
+        "icon": "icons/vedic.svg",
+        "extensions": [
+          "ved",
+          "veda",
+          "vedic"
+        ]
+      },
+      {
+        "icon": "icons/email.svg",
+        "extensions": [
+          "edb",
+          "eml",
+          "emlx",
+          "ics",
+          "mbox",
+          "msg",
+          "oft",
+          "olm",
+          "ost",
+          "p7s",
+          "pst",
+          "rpmsg",
+          "tnef"
+        ],
+        "fileNames": [
+          ".mailmap"
+        ]
+      },
+      {
+        "icon": "icons/audio.svg",
+        "extensions": [
+          "8svx",
+          "aa",
+          "aac",
+          "aax",
+          "ac3",
+          "aif",
+          "aiff",
+          "alac",
+          "amr",
+          "ape",
+          "caf",
+          "cda",
+          "cdr",
+          "dss",
+          "ec3",
+          "efs",
+          "enc",
+          "flac",
+          "flp",
+          "gsm",
+          "it",
+          "m3u",
+          "m3u8",
+          "m4a",
+          "m4b",
+          "m4p",
+          "m4r",
+          "mid",
+          "mka",
+          "mmf",
+          "mod",
+          "mp3",
+          "mpc",
+          "mscz",
+          "mtm",
+          "mui",
+          "musx",
+          "mxl",
+          "nsa",
+          "opus",
+          "pkf",
+          "qcp",
+          "ra",
+          "rf64",
+          "rip",
+          "sdt",
+          "sesx",
+          "sf2",
+          "stap",
+          "tg",
+          "voc",
+          "vqf",
+          "wav",
+          "weba",
+          "wfp",
+          "wma",
+          "wpl",
+          "wproj",
+          "wv"
+        ]
+      },
+      {
+        "icon": "icons/coffee.svg",
+        "extensions": [
+          "coffee",
+          "cson",
+          "iced"
+        ]
+      },
+      {
+        "icon": "icons/document.svg",
+        "extensions": [
+          "txt"
+        ]
+      },
+      {
+        "icon": "icons/lyric.svg",
+        "extensions": [
+          "lrc"
+        ]
+      },
+      {
+        "icon": "icons/graphql.svg",
+        "extensions": [
+          "graphql",
+          "gql"
+        ],
+        "fileNames": [
+          ".graphqlrc",
+          ".graphqlrc.json",
+          ".graphqlrc.jsonc",
+          ".graphqlrc.json5",
+          ".graphqlrc.yaml",
+          ".graphqlrc.yml",
+          ".graphqlrc.toml",
+          ".graphqlrc.js",
+          ".graphqlrc.mjs",
+          ".graphqlrc.cjs",
+          ".graphqlrc.ts",
+          ".graphqlrc.mts",
+          ".graphqlrc.cts",
+          "graphql.config.json",
+          "graphql.config.jsonc",
+          "graphql.config.json5",
+          "graphql.config.yaml",
+          "graphql.config.yml",
+          "graphql.config.toml",
+          "graphql.config.js",
+          "graphql.config.mjs",
+          "graphql.config.cjs",
+          "graphql.config.ts",
+          "graphql.config.mts",
+          "graphql.config.cts",
+          ".graphqlconfig"
+        ]
+      },
+      {
+        "icon": "icons/rust.svg",
+        "extensions": [
+          "rs",
+          "ron"
+        ]
+      },
+      {
+        "icon": "icons/raml.svg",
+        "extensions": [
+          "raml"
+        ]
+      },
+      {
+        "icon": "icons/xaml.svg",
+        "extensions": [
+          "xaml"
+        ],
+        "fileNames": [
+          "XamlStyler.json",
+          "xamlstyler.json"
+        ]
+      },
+      {
+        "icon": "icons/haskell.svg",
+        "extensions": [
+          "hs",
+          "lhs"
+        ]
+      },
+      {
+        "icon": "icons/kotlin.svg",
+        "extensions": [
+          "kt",
+          "kts"
+        ]
+      },
+      {
+        "icon": "icons/mist.svg",
+        "extensions": [
+          "mist.js",
+          "mist.ts",
+          "mist.jsx",
+          "mist.tsx"
+        ]
+      },
+      {
+        "icon": "icons/otne.svg",
+        "extensions": [
+          "otne"
+        ]
+      },
+      {
+        "icon": "icons/git.svg",
+        "extensions": [
+          "patch"
+        ],
+        "fileNames": [
+          ".git",
+          ".gitignore",
+          ".gitmessage",
+          ".gitignore-global",
+          ".gitignore_global",
+          ".gitattributes",
+          ".gitattributes-global",
+          ".gitattributes_global",
+          ".gitconfig",
+          ".gitmodules",
+          ".gitkeep",
+          ".keep",
+          ".gitpreserve",
+          ".gitinclude",
+          ".git-blame-ignore",
+          ".git-blame-ignore-revs",
+          ".git-for-windows-updater",
+          "git-history",
+          "COMMIT_EDITMSG",
+          "MERGE_MSG",
+          "git-rebase-todo",
+          "commit_editmsg",
+          "merge_msg"
+        ]
+      },
+      {
+        "icon": "icons/diff.svg",
+        "extensions": [
+          "diff",
+          "rej"
+        ]
+      },
+      {
+        "icon": "icons/lua.svg",
+        "extensions": [
+          "lua"
+        ],
+        "fileNames": [
+          ".luacheckrc"
+        ]
+      },
+      {
+        "icon": "icons/clojure.svg",
+        "extensions": [
+          "clj",
+          "cljs",
+          "cljc",
+          "cljx",
+          "clojure",
+          "edn"
+        ]
+      },
+      {
+        "icon": "icons/groovy.svg",
+        "extensions": [
+          "groovy",
+          "gvy"
+        ]
+      },
+      {
+        "icon": "icons/nextflow.svg",
+        "extensions": [
+          "nf"
+        ]
+      },
+      {
+        "icon": "icons/r.svg",
+        "extensions": [
+          "r",
+          "rmd",
+          "rhistory",
+          "rprofile",
+          "rt"
+        ],
+        "fileNames": [
+          ".Rhistory",
+          ".rhistory"
+        ]
+      },
+      {
+        "icon": "icons/dart.svg",
+        "extensions": [
+          "dart"
+        ],
+        "fileNames": [
+          ".pubignore"
+        ]
+      },
+      {
+        "icon": "icons/dart_generated.svg",
+        "extensions": [
+          "freezed.dart",
+          "g.dart"
+        ]
+      },
+      {
+        "icon": "icons/actionscript.svg",
+        "extensions": [
+          "as"
+        ]
+      },
+      {
+        "icon": "icons/mxml.svg",
+        "extensions": [
+          "mxml"
+        ]
+      },
+      {
+        "icon": "icons/autohotkey.svg",
+        "extensions": [
+          "ahk"
+        ]
+      },
+      {
+        "icon": "icons/flash.svg",
+        "extensions": [
+          "swf"
+        ]
+      },
+      {
+        "icon": "icons/adobe-swc.svg",
+        "extensions": [
+          "swc"
+        ]
+      },
+      {
+        "icon": "icons/swc.svg",
+        "extensions": [
+          "swcrc"
+        ]
+      },
+      {
+        "icon": "icons/cmake.svg",
+        "extensions": [
+          "cmake"
+        ],
+        "fileNames": [
+          "cmakelists.txt",
+          "cmakecache.txt",
+          "CMakePresets.json",
+          "CMakeLists.txt",
+          "cmakepresets.json"
+        ]
+      },
+      {
+        "icon": "icons/assembly.svg",
+        "extensions": [
+          "asm",
+          "a51",
+          "inc",
+          "nasm",
+          "s",
+          "ms",
+          "agc",
+          "ags",
+          "aea",
+          "argus",
+          "mitigus",
+          "binsource"
+        ]
+      },
+      {
+        "icon": "icons/vue.svg",
+        "extensions": [
+          "vue"
+        ]
+      },
+      {
+        "icon": "icons/ocaml.svg",
+        "extensions": [
+          "ml",
+          "mli",
+          "cmx"
+        ]
+      },
+      {
+        "icon": "icons/odin.svg",
+        "extensions": [
+          "odin"
+        ]
+      },
+      {
+        "icon": "icons/onnx.svg",
+        "extensions": [
+          "onnx"
+        ]
+      },
+      {
+        "icon": "icons/safetensors.svg",
+        "extensions": [
+          "safetensors"
+        ]
+      },
+      {
+        "icon": "icons/javascript-map.svg",
+        "extensions": [
+          "js.map",
+          "mjs.map",
+          "cjs.map"
+        ]
+      },
+      {
+        "icon": "icons/css-map.svg",
+        "extensions": [
+          "css.map"
+        ]
+      },
+      {
+        "icon": "icons/lock.svg",
+        "extensions": [
+          "lock"
+        ],
+        "fileNames": [
+          "security.md",
+          "security.txt",
+          "security",
+          "SECURITY.md",
+          "Security.md",
+          "SECURITY.txt",
+          "Security.txt",
+          "SECURITY",
+          "Security"
+        ]
+      },
+      {
+        "icon": "icons/handlebars.svg",
+        "extensions": [
+          "hbs",
+          "mustache",
+          "handlebars",
+          "hjs"
+        ]
+      },
+      {
+        "icon": "icons/perl.svg",
+        "extensions": [
+          "pm",
+          "raku",
+          "pod",
+          "psgi",
+          "t"
+        ]
+      },
+      {
+        "icon": "icons/haxe.svg",
+        "extensions": [
+          "hx"
+        ]
+      },
+      {
+        "icon": "icons/test-ts.svg",
+        "extensions": [
+          "spec.ts",
+          "spec.cts",
+          "spec.mts",
+          "cy.ts",
+          "e2e-spec.ts",
+          "e2e-spec.cts",
+          "e2e-spec.mts",
+          "test.ts",
+          "test.cts",
+          "test.mts",
+          "ts.snap",
+          "cts.snap",
+          "mts.snap",
+          "spec-d.ts",
+          "test-d.ts"
+        ]
+      },
+      {
+        "icon": "icons/test-jsx.svg",
+        "extensions": [
+          "spec.tsx",
+          "test.tsx",
+          "tsx.snap",
+          "spec.jsx",
+          "test.jsx",
+          "jsx.snap",
+          "cy.jsx",
+          "cy.tsx",
+          "spec-d.tsx",
+          "test-d.tsx"
+        ]
+      },
+      {
+        "icon": "icons/test-js.svg",
+        "extensions": [
+          "spec.js",
+          "spec.cjs",
+          "spec.mjs",
+          "e2e-spec.js",
+          "e2e-spec.cjs",
+          "e2e-spec.mjs",
+          "test.js",
+          "test.cjs",
+          "test.mjs",
+          "js.snap",
+          "cjs.snap",
+          "mjs.snap",
+          "cy.js"
+        ]
+      },
+      {
+        "icon": "icons/angular.svg",
+        "extensions": [
+          "module.ts",
+          "module.js",
+          "ng-template"
+        ],
+        "fileNames": [
+          "angular-cli.json",
+          ".angular-cli.json",
+          "angular.json",
+          "ng-package.json"
+        ]
+      },
+      {
+        "icon": "icons/angular-component.svg",
+        "extensions": [
+          "component.ts",
+          "component.js"
+        ]
+      },
+      {
+        "icon": "icons/angular-guard.svg",
+        "extensions": [
+          "guard.ts",
+          "guard.js"
+        ]
+      },
+      {
+        "icon": "icons/angular-service.svg",
+        "extensions": [
+          "service.ts",
+          "service.js"
+        ]
+      },
+      {
+        "icon": "icons/angular-pipe.svg",
+        "extensions": [
+          "pipe.ts",
+          "pipe.js",
+          "filter.js"
+        ]
+      },
+      {
+        "icon": "icons/angular-directive.svg",
+        "extensions": [
+          "directive.ts",
+          "directive.js"
+        ]
+      },
+      {
+        "icon": "icons/angular-resolver.svg",
+        "extensions": [
+          "resolver.ts",
+          "resolver.js"
+        ]
+      },
+      {
+        "icon": "icons/angular-interceptor.svg",
+        "extensions": [
+          "interceptor.ts",
+          "interceptor.js"
+        ]
+      },
+      {
+        "icon": "icons/puppet.svg",
+        "extensions": [
+          "pp"
+        ]
+      },
+      {
+        "icon": "icons/elixir.svg",
+        "extensions": [
+          "ex",
+          "exs",
+          "eex",
+          "leex",
+          "heex"
+        ]
+      },
+      {
+        "icon": "icons/livescript.svg",
+        "extensions": [
+          "ls"
+        ]
+      },
+      {
+        "icon": "icons/erlang.svg",
+        "extensions": [
+          "erl"
+        ]
+      },
+      {
+        "icon": "icons/twig.svg",
+        "extensions": [
+          "twig"
+        ]
+      },
+      {
+        "icon": "icons/julia.svg",
+        "extensions": [
+          "jl"
+        ]
+      },
+      {
+        "icon": "icons/elm.svg",
+        "extensions": [
+          "elm"
+        ]
+      },
+      {
+        "icon": "icons/purescript.svg",
+        "extensions": [
+          "pure",
+          "purs"
+        ]
+      },
+      {
+        "icon": "icons/smarty.svg",
+        "extensions": [
+          "tpl"
+        ]
+      },
+      {
+        "icon": "icons/stylus.svg",
+        "extensions": [
+          "styl"
+        ]
+      },
+      {
+        "icon": "icons/reason.svg",
+        "extensions": [
+          "re",
+          "rei"
+        ]
+      },
+      {
+        "icon": "icons/bucklescript.svg",
+        "extensions": [
+          "cmj"
+        ]
+      },
+      {
+        "icon": "icons/merlin.svg",
+        "extensions": [
+          "merlin"
+        ]
+      },
+      {
+        "icon": "icons/verilog.svg",
+        "extensions": [
+          "vhd",
+          "vhdx",
+          "sv",
+          "svh",
+          "vhdl"
+        ]
+      },
+      {
+        "icon": "icons/mathematica.svg",
+        "extensions": [
+          "nb"
+        ]
+      },
+      {
+        "icon": "icons/wolframlanguage.svg",
+        "extensions": [
+          "wl",
+          "wls"
+        ]
+      },
+      {
+        "icon": "icons/nunjucks.svg",
+        "extensions": [
+          "njk",
+          "nunjucks"
+        ]
+      },
+      {
+        "icon": "icons/robot.svg",
+        "extensions": [
+          "robot"
+        ]
+      },
+      {
+        "icon": "icons/solidity.svg",
+        "extensions": [
+          "sol"
+        ]
+      },
+      {
+        "icon": "icons/autoit.svg",
+        "extensions": [
+          "au3"
+        ]
+      },
+      {
+        "icon": "icons/haml.svg",
+        "extensions": [
+          "haml"
+        ]
+      },
+      {
+        "icon": "icons/yang.svg",
+        "extensions": [
+          "yang"
+        ]
+      },
+      {
+        "icon": "icons/mjml.svg",
+        "extensions": [
+          "mjml"
+        ],
+        "fileNames": [
+          ".mjmlconfig"
+        ]
+      },
+      {
+        "icon": "icons/terraform.svg",
+        "extensions": [
+          "tf",
+          "tf.json",
+          "tfvars",
+          "tfstate",
+          "tfbackend",
+          "terraformignore"
+        ]
+      },
+      {
+        "icon": "icons/opentofu_light.svg",
+        "extensions": [
+          "tofu"
+        ]
+      },
+      {
+        "icon": "icons/laravel.svg",
+        "extensions": [
+          "blade.php",
+          "inky.php"
+        ],
+        "fileNames": [
+          "artisan"
+        ]
+      },
+      {
+        "icon": "icons/applescript.svg",
+        "extensions": [
+          "applescript",
+          "ipa"
+        ]
+      },
+      {
+        "icon": "icons/cake.svg",
+        "extensions": [
+          "cake"
+        ]
+      },
+      {
+        "icon": "icons/cucumber.svg",
+        "extensions": [
+          "feature",
+          "features"
+        ]
+      },
+      {
+        "icon": "icons/nim.svg",
+        "extensions": [
+          "nim",
+          "nimble"
+        ]
+      },
+      {
+        "icon": "icons/apiblueprint.svg",
+        "extensions": [
+          "apib",
+          "apiblueprint"
+        ]
+      },
+      {
+        "icon": "icons/riot.svg",
+        "extensions": [
+          "riot",
+          "tag"
+        ]
+      },
+      {
+        "icon": "icons/vfl.svg",
+        "extensions": [
+          "vfl"
+        ],
+        "fileNames": [
+          ".vfl"
+        ]
+      },
+      {
+        "icon": "icons/kl.svg",
+        "extensions": [
+          "kl"
+        ],
+        "fileNames": [
+          ".kl"
+        ]
+      },
+      {
+        "icon": "icons/postcss.svg",
+        "extensions": [
+          "pcss",
+          "sss"
+        ],
+        "fileNames": [
+          ".postcssrc",
+          ".postcssrc.json",
+          ".postcssrc.jsonc",
+          ".postcssrc.json5",
+          ".postcssrc.yaml",
+          ".postcssrc.yml",
+          ".postcssrc.toml",
+          ".postcssrc.js",
+          ".postcssrc.mjs",
+          ".postcssrc.cjs",
+          ".postcssrc.ts",
+          ".postcssrc.mts",
+          ".postcssrc.cts",
+          "postcss.config.json",
+          "postcss.config.jsonc",
+          "postcss.config.json5",
+          "postcss.config.yaml",
+          "postcss.config.yml",
+          "postcss.config.toml",
+          "postcss.config.js",
+          "postcss.config.mjs",
+          "postcss.config.cjs",
+          "postcss.config.ts",
+          "postcss.config.mts",
+          "postcss.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/todo.svg",
+        "extensions": [
+          "todo"
+        ],
+        "fileNames": [
+          "todo.md",
+          "todos.md",
+          "TODO.md"
+        ]
+      },
+      {
+        "icon": "icons/coldfusion.svg",
+        "extensions": [
+          "cfml",
+          "cfc",
+          "lucee",
+          "cfm"
+        ]
+      },
+      {
+        "icon": "icons/cabal.svg",
+        "extensions": [
+          "cabal"
+        ],
+        "fileNames": [
+          "cabal.project",
+          "cabal.project.freeze",
+          "cabal.project.local"
+        ]
+      },
+      {
+        "icon": "icons/nix.svg",
+        "extensions": [
+          "nix"
+        ]
+      },
+      {
+        "icon": "icons/slim.svg",
+        "extensions": [
+          "slim"
+        ]
+      },
+      {
+        "icon": "icons/http.svg",
+        "extensions": [
+          "http",
+          "rest"
+        ],
+        "fileNames": [
+          "CNAME",
+          "cname"
+        ]
+      },
+      {
+        "icon": "icons/restql.svg",
+        "extensions": [
+          "rql",
+          "restql"
+        ]
+      },
+      {
+        "icon": "icons/kivy.svg",
+        "extensions": [
+          "kv"
+        ]
+      },
+      {
+        "icon": "icons/graphcool.svg",
+        "extensions": [
+          "graphcool"
+        ],
+        "fileNames": [
+          "project.graphcool"
+        ]
+      },
+      {
+        "icon": "icons/sbt.svg",
+        "extensions": [
+          "sbt"
+        ]
+      },
+      {
+        "icon": "icons/android.svg",
+        "extensions": [
+          "apk",
+          "smali",
+          "dex"
+        ],
+        "fileNames": [
+          "androidmanifest.xml"
+        ]
+      },
+      {
+        "icon": "icons/tune.svg",
+        "extensions": [
+          "env"
+        ],
+        "fileNames": [
+          ".env.defaults",
+          ".env.example",
+          ".env.sample",
+          ".env.template",
+          ".env.schema",
+          ".env.local",
+          ".env.dev",
+          ".env.development",
+          ".env.alpha",
+          ".env.e2e",
+          ".env.qa",
+          ".env.dist",
+          ".env.preprod",
+          ".env.prod",
+          ".env.production",
+          ".env.prod.example",
+          ".env.production.example",
+          ".env.stg",
+          ".env.stage",
+          ".env.staging",
+          ".env.preview",
+          ".env.test",
+          ".env.testing",
+          ".env.dev.local",
+          ".env.development.local",
+          ".env.qa.local",
+          ".env.prod.local",
+          ".env.production.local",
+          ".env.stg.local",
+          ".env.staging.local",
+          ".env.test.local",
+          ".env.test.example",
+          ".env.uat",
+          ".vars",
+          ".dev.vars"
+        ]
+      },
+      {
+        "icon": "icons/gitlab.svg",
+        "extensions": [
+          "gitlab-ci.yml"
+        ]
+      },
+      {
+        "icon": "icons/jenkins.svg",
+        "extensions": [
+          "jenkinsfile",
+          "jenkins"
+        ],
+        "fileNames": [
+          "jenkinsfile",
+          "Jenkinsfile"
+        ]
+      },
+      {
+        "icon": "icons/figma.svg",
+        "extensions": [
+          "fig"
+        ]
+      },
+      {
+        "icon": "icons/huff_light.svg",
+        "extensions": [
+          "huff"
+        ]
+      },
+      {
+        "icon": "icons/crystal_light.svg",
+        "extensions": [
+          "cr",
+          "ecr"
+        ]
+      },
+      {
+        "icon": "icons/drone_light.svg",
+        "extensions": [
+          "drone.yml"
+        ],
+        "fileNames": [
+          ".drone.yml"
+        ]
+      },
+      {
+        "icon": "icons/cuda.svg",
+        "extensions": [
+          "cu",
+          "cuh"
+        ]
+      },
+      {
+        "icon": "icons/log.svg",
+        "extensions": [
+          "log"
+        ]
+      },
+      {
+        "icon": "icons/dotjs.svg",
+        "extensions": [
+          "def",
+          "dot",
+          "jst"
+        ]
+      },
+      {
+        "icon": "icons/ejs.svg",
+        "extensions": [
+          "ejs"
+        ]
+      },
+      {
+        "icon": "icons/processing.svg",
+        "extensions": [
+          "pde"
+        ]
+      },
+      {
+        "icon": "icons/storybook.svg",
+        "extensions": [
+          "stories.js",
+          "stories.jsx",
+          "stories.mdx",
+          "story.js",
+          "story.jsx",
+          "stories.ts",
+          "stories.tsx",
+          "story.ts",
+          "story.tsx",
+          "stories.svelte",
+          "story.mdx",
+          "stories.vue"
+        ]
+      },
+      {
+        "icon": "icons/wepy.svg",
+        "extensions": [
+          "wpy"
+        ]
+      },
+      {
+        "icon": "icons/hcl_light.svg",
+        "extensions": [
+          "hcl"
+        ]
+      },
+      {
+        "icon": "icons/san.svg",
+        "extensions": [
+          "san"
+        ]
+      },
+      {
+        "icon": "icons/quokka.svg",
+        "extensions": [
+          "quokka.js",
+          "quokka.ts",
+          "quokka.jsx",
+          "quokka.tsx"
+        ]
+      },
+      {
+        "icon": "icons/django.svg",
+        "extensions": [
+          "djt"
+        ]
+      },
+      {
+        "icon": "icons/red.svg",
+        "extensions": [
+          "red"
+        ]
+      },
+      {
+        "icon": "icons/makefile.svg",
+        "extensions": [
+          "mk"
+        ],
+        "fileNames": [
+          "makefile",
+          "gnumakefile",
+          "kbuild",
+          "Makefile",
+          "GNUmakefile"
+        ]
+      },
+      {
+        "icon": "icons/foxpro.svg",
+        "extensions": [
+          "fxp",
+          "prg"
+        ]
+      },
+      {
+        "icon": "icons/i18n.svg",
+        "extensions": [
+          "pot",
+          "po",
+          "mo",
+          "lang",
+          "xlf"
+        ]
+      },
+      {
+        "icon": "icons/webassembly.svg",
+        "extensions": [
+          "wat",
+          "wasm"
+        ]
+      },
+      {
+        "icon": "icons/jupyter.svg",
+        "extensions": [
+          "ipynb"
+        ]
+      },
+      {
+        "icon": "icons/d.svg",
+        "extensions": [
+          "d"
+        ]
+      },
+      {
+        "icon": "icons/mdx.svg",
+        "extensions": [
+          "mdx"
+        ]
+      },
+      {
+        "icon": "icons/mdsvex.svg",
+        "extensions": [
+          "svx"
+        ]
+      },
+      {
+        "icon": "icons/ballerina.svg",
+        "extensions": [
+          "bal",
+          "balx"
+        ]
+      },
+      {
+        "icon": "icons/racket.svg",
+        "extensions": [
+          "rkt"
+        ]
+      },
+      {
+        "icon": "icons/bazel.svg",
+        "extensions": [
+          "bzl",
+          "bazel"
+        ],
+        "fileNames": [
+          ".bazelignore",
+          ".bazelrc",
+          ".bazelversion"
+        ]
+      },
+      {
+        "icon": "icons/mint.svg",
+        "extensions": [
+          "mint"
+        ]
+      },
+      {
+        "icon": "icons/velocity.svg",
+        "extensions": [
+          "vm",
+          "fhtml",
+          "vtl"
+        ]
+      },
+      {
+        "icon": "icons/godot.svg",
+        "extensions": [
+          "gd"
+        ]
+      },
+      {
+        "icon": "icons/godot-assets.svg",
+        "extensions": [
+          "godot",
+          "tres",
+          "tscn",
+          "gdns",
+          "gdnlib",
+          "gdshader",
+          "gdshaderinc",
+          "gdextension"
+        ],
+        "fileNames": [
+          ".gdignore",
+          "._sc_",
+          "_sc_"
+        ]
+      },
+      {
+        "icon": "icons/azure-pipelines.svg",
+        "extensions": [
+          "azure-pipelines.yml",
+          "azure-pipelines.yaml",
+          "azure-pipelines-main.yml",
+          "azure-pipelines-main.yaml"
+        ],
+        "fileNames": [
+          "azure-pipelines.yml",
+          "azure-pipelines.yaml",
+          "azure-pipelines-main.yml",
+          "azure-pipelines-main.yaml"
+        ]
+      },
+      {
+        "icon": "icons/azure.svg",
+        "extensions": [
+          "azcli"
+        ]
+      },
+      {
+        "icon": "icons/vagrant.svg",
+        "extensions": [
+          "vagrantfile"
+        ],
+        "fileNames": [
+          "vagrantfile",
+          "Vagrantfile"
+        ]
+      },
+      {
+        "icon": "icons/prisma.svg",
+        "extensions": [
+          "prisma"
+        ],
+        "fileNames": [
+          "prisma7.config.js",
+          "prisma7.config.mjs",
+          "prisma7.config.cjs",
+          "prisma7.config.ts",
+          "prisma7.config.mts",
+          "prisma7.config.cts",
+          "prisma.config.js",
+          "prisma.config.mjs",
+          "prisma.config.cjs",
+          "prisma.config.ts",
+          "prisma.config.mts",
+          "prisma.config.cts",
+          "prisma.yml"
+        ]
+      },
+      {
+        "icon": "icons/razor.svg",
+        "extensions": [
+          "cshtml",
+          "vbhtml",
+          "razor"
+        ]
+      },
+      {
+        "icon": "icons/abc.svg",
+        "extensions": [
+          "abc"
+        ]
+      },
+      {
+        "icon": "icons/asciidoc.svg",
+        "extensions": [
+          "ad",
+          "adoc",
+          "asciidoc"
+        ]
+      },
+      {
+        "icon": "icons/edge.svg",
+        "extensions": [
+          "edge"
+        ]
+      },
+      {
+        "icon": "icons/scheme.svg",
+        "extensions": [
+          "ss",
+          "scm"
+        ]
+      },
+      {
+        "icon": "icons/lisp.svg",
+        "extensions": [
+          "lisp",
+          "lsp",
+          "cl",
+          "fast"
+        ]
+      },
+      {
+        "icon": "icons/3d.svg",
+        "extensions": [
+          "stl",
+          "stp",
+          "step",
+          "ste",
+          "obj",
+          "o",
+          "ac",
+          "dwg",
+          "dxf",
+          "fbx",
+          "mesh",
+          "3dm",
+          "3mf",
+          "catpart",
+          "catproduct",
+          "f3d",
+          "iam",
+          "ige",
+          "iges",
+          "igs",
+          "ipt",
+          "jt",
+          "mqo",
+          "pmd",
+          "pmx",
+          "prt",
+          "sab",
+          "sat",
+          "skp",
+          "sldasm",
+          "slddrw",
+          "sldprt",
+          "smb",
+          "smt",
+          "vac",
+          "vdp",
+          "vox",
+          "gltf",
+          "glb",
+          "3ds",
+          "dae",
+          "ply",
+          "wrl",
+          "usd",
+          "usdz",
+          "wire",
+          "x_b",
+          "x_t",
+          "123dx"
+        ]
+      },
+      {
+        "icon": "icons/svg.svg",
+        "extensions": [
+          "svg"
+        ]
+      },
+      {
+        "icon": "icons/adobe-illustrator_light.svg",
+        "extensions": [
+          "ai",
+          "ait"
+        ]
+      },
+      {
+        "icon": "icons/adobe-photoshop_light.svg",
+        "extensions": [
+          "psd",
+          "psb",
+          "psdt"
+        ]
+      },
+      {
+        "icon": "icons/svelte.svg",
+        "extensions": [
+          "svelte"
+        ],
+        "fileNames": [
+          "svelte.config.js",
+          "svelte.config.mjs",
+          "svelte.config.cjs",
+          "svelte.config.ts",
+          "svelte.config.mts",
+          "svelte.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/svelte_js.svg",
+        "extensions": [
+          "svelte.js"
+        ]
+      },
+      {
+        "icon": "icons/svelte_ts.svg",
+        "extensions": [
+          "svelte.ts"
+        ]
+      },
+      {
+        "icon": "icons/vim.svg",
+        "extensions": [
+          "vimrc",
+          "gvimrc",
+          "exrc",
+          "vim",
+          "viminfo"
+        ]
+      },
+      {
+        "icon": "icons/moonscript.svg",
+        "extensions": [
+          "moon"
+        ]
+      },
+      {
+        "icon": "icons/advpl.svg",
+        "extensions": [
+          "prw",
+          "prx"
+        ]
+      },
+      {
+        "icon": "icons/advpl-ptm.svg",
+        "extensions": [
+          "ptm"
+        ]
+      },
+      {
+        "icon": "icons/advpl-tlpp.svg",
+        "extensions": [
+          "tlpp"
+        ]
+      },
+      {
+        "icon": "icons/advpl-include.svg",
+        "extensions": [
+          "ch"
+        ]
+      },
+      {
+        "icon": "icons/disc.svg",
+        "extensions": [
+          "iso",
+          "vmdk",
+          "hdd",
+          "qcow",
+          "qcow2",
+          "qed",
+          "dmg"
+        ]
+      },
+      {
+        "icon": "icons/fortran.svg",
+        "extensions": [
+          "f",
+          "f77",
+          "f90",
+          "f95",
+          "f03",
+          "f08"
+        ]
+      },
+      {
+        "icon": "icons/tcl.svg",
+        "extensions": [
+          "tcl",
+          "do"
+        ]
+      },
+      {
+        "icon": "icons/liquid.svg",
+        "extensions": [
+          "liquid"
+        ]
+      },
+      {
+        "icon": "icons/prolog.svg",
+        "extensions": [
+          "p",
+          "pro",
+          "pl"
+        ]
+      },
+      {
+        "icon": "icons/coconut.svg",
+        "extensions": [
+          "coco"
+        ]
+      },
+      {
+        "icon": "icons/sketch.svg",
+        "extensions": [
+          "sketch"
+        ]
+      },
+      {
+        "icon": "icons/pawn.svg",
+        "extensions": [
+          "pwn",
+          "amx"
+        ]
+      },
+      {
+        "icon": "icons/forth.svg",
+        "extensions": [
+          "4th",
+          "fth",
+          "frt"
+        ]
+      },
+      {
+        "icon": "icons/uml_light.svg",
+        "extensions": [
+          "iuml",
+          "pu",
+          "puml",
+          "plantuml",
+          "wsd"
+        ]
+      },
+      {
+        "icon": "icons/meson.svg",
+        "extensions": [
+          "wrap"
+        ],
+        "fileNames": [
+          "meson.build",
+          "meson_options.txt",
+          "meson.options"
+        ]
+      },
+      {
+        "icon": "icons/dhall.svg",
+        "extensions": [
+          "dhall",
+          "dhallb"
+        ]
+      },
+      {
+        "icon": "icons/sml.svg",
+        "extensions": [
+          "sml",
+          "mlton",
+          "mlb",
+          "sig",
+          "fun",
+          "cm",
+          "lex",
+          "use",
+          "grm"
+        ]
+      },
+      {
+        "icon": "icons/opam.svg",
+        "extensions": [
+          "opam"
+        ]
+      },
+      {
+        "icon": "icons/imba.svg",
+        "extensions": [
+          "imba"
+        ]
+      },
+      {
+        "icon": "icons/drawio.svg",
+        "extensions": [
+          "drawio",
+          "dio"
+        ]
+      },
+      {
+        "icon": "icons/pascal.svg",
+        "extensions": [
+          "pas"
+        ]
+      },
+      {
+        "icon": "icons/unity.svg",
+        "extensions": [
+          "unity",
+          "unitypackage"
+        ]
+      },
+      {
+        "icon": "icons/sas.svg",
+        "extensions": [
+          "sas",
+          "sas7bdat",
+          "sashdat",
+          "astore",
+          "ast",
+          "sast"
+        ]
+      },
+      {
+        "icon": "icons/nuget.svg",
+        "extensions": [
+          "nupkg",
+          "nuspec"
+        ],
+        "fileNames": [
+          "nuget.config",
+          ".nuspec",
+          "nuget.exe"
+        ]
+      },
+      {
+        "icon": "icons/command.svg",
+        "extensions": [
+          "command"
+        ]
+      },
+      {
+        "icon": "icons/denizenscript.svg",
+        "extensions": [
+          "dsc"
+        ]
+      },
+      {
+        "icon": "icons/search.svg",
+        "extensions": [
+          "code-search"
+        ]
+      },
+      {
+        "icon": "icons/nginx.svg",
+        "extensions": [
+          "nginx",
+          "nginxconf",
+          "nginxconfig"
+        ],
+        "fileNames": [
+          "nginx.conf"
+        ]
+      },
+      {
+        "icon": "icons/minecraft.svg",
+        "extensions": [
+          "mcfunction",
+          "mcmeta",
+          "mcr",
+          "mca",
+          "mcgame",
+          "mclevel",
+          "mcworld",
+          "mine",
+          "mus",
+          "mcstructure",
+          "mcpack",
+          "mcaddon",
+          "mctemplate",
+          "mcproject"
+        ],
+        "fileNames": [
+          ".mcattributes",
+          ".mcdefinitions",
+          ".mcignore"
+        ]
+      },
+      {
+        "icon": "icons/rescript.svg",
+        "extensions": [
+          "res"
+        ]
+      },
+      {
+        "icon": "icons/rescript-interface.svg",
+        "extensions": [
+          "resi"
+        ]
+      },
+      {
+        "icon": "icons/duc.svg",
+        "extensions": [
+          "duc"
+        ],
+        "fileNames": [
+          "duc.fbs"
+        ]
+      },
+      {
+        "icon": "icons/brainfuck.svg",
+        "extensions": [
+          "b",
+          "bf"
+        ]
+      },
+      {
+        "icon": "icons/bicep.svg",
+        "extensions": [
+          "bicep"
+        ]
+      },
+      {
+        "icon": "icons/cobol.svg",
+        "extensions": [
+          "cob",
+          "cbl"
+        ]
+      },
+      {
+        "icon": "icons/grain.svg",
+        "extensions": [
+          "gr"
+        ]
+      },
+      {
+        "icon": "icons/lolcode.svg",
+        "extensions": [
+          "lol"
+        ]
+      },
+      {
+        "icon": "icons/idris.svg",
+        "extensions": [
+          "idr",
+          "ibc"
+        ]
+      },
+      {
+        "icon": "icons/pipeline.svg",
+        "extensions": [
+          "pipeline"
+        ]
+      },
+      {
+        "icon": "icons/opa.svg",
+        "extensions": [
+          "rego"
+        ]
+      },
+      {
+        "icon": "icons/windicss.svg",
+        "extensions": [
+          "windi"
+        ],
+        "fileNames": [
+          "windi.config.js",
+          "windi.config.cjs",
+          "windi.config.ts",
+          "windi.config.cts",
+          "windi.config.json"
+        ]
+      },
+      {
+        "icon": "icons/scala.svg",
+        "extensions": [
+          "scala",
+          "sc"
+        ]
+      },
+      {
+        "icon": "icons/lilypond.svg",
+        "extensions": [
+          "ly"
+        ]
+      },
+      {
+        "icon": "icons/vlang.svg",
+        "extensions": [
+          "v"
+        ],
+        "fileNames": [
+          "vpkg.json",
+          "v.mod"
+        ]
+      },
+      {
+        "icon": "icons/chess_light.svg",
+        "extensions": [
+          "pgn",
+          "fen"
+        ]
+      },
+      {
+        "icon": "icons/gemini.svg",
+        "extensions": [
+          "gmi",
+          "gemini"
+        ]
+      },
+      {
+        "icon": "icons/php.svg",
+        "extensions": [
+          "php",
+          "php4",
+          "php5",
+          "phtml",
+          "ctp"
+        ]
+      },
+      {
+        "icon": "icons/tsconfig.svg",
+        "extensions": [
+          "tsconfig.json"
+        ],
+        "fileNames": [
+          "tsconfig.json",
+          "tsconfig.app.json",
+          "tsconfig.editor.json",
+          "tsconfig.spec.json",
+          "tsconfig.base.json",
+          "tsconfig.build.json",
+          "tsconfig.eslint.json",
+          "tsconfig.lib.json",
+          "tsconfig.lib.prod.json",
+          "tsconfig.node.json",
+          "tsconfig.test.json",
+          "tsconfig.e2e.json",
+          "tsconfig.web.json",
+          "tsconfig.webworker.json",
+          "tsconfig.worker.json",
+          "tsconfig.config.json",
+          "tsconfig.vitest.json",
+          "tsconfig.cjs.json",
+          "tsconfig.esm.json",
+          "tsconfig.mjs.json",
+          "tsconfig.doc.json",
+          "tsconfig.paths.json",
+          "tsconfig.main.json",
+          "tsconfig.renderer.json",
+          "tsconfig.server.json",
+          "tsconfig.client.json",
+          "tsconfig.declaration.json",
+          "tsconfig.dev.json",
+          "tsconfig.prod.json"
+        ]
+      },
+      {
+        "icon": "icons/tauri.svg",
+        "extensions": [
+          "tauri"
+        ],
+        "fileNames": [
+          "tauri.conf.json",
+          "tauri.config.json",
+          "tauri.linux.conf.json",
+          "tauri.windows.conf.json",
+          "tauri.macos.conf.json",
+          ".taurignore"
+        ]
+      },
+      {
+        "icon": "icons/jsconfig.svg",
+        "extensions": [
+          "jsconfig.json"
+        ],
+        "fileNames": [
+          "jsconfig.json"
+        ]
+      },
+      {
+        "icon": "icons/ada.svg",
+        "extensions": [
+          "ada",
+          "adb",
+          "ads",
+          "ali"
+        ]
+      },
+      {
+        "icon": "icons/horusec.svg",
+        "extensions": [
+          "horusec-config.json"
+        ],
+        "fileNames": [
+          "horusec-config.json"
+        ]
+      },
+      {
+        "icon": "icons/pdm.svg",
+        "extensions": [
+          "pdm.lock",
+          "pdm.toml"
+        ],
+        "fileNames": [
+          "pdm.lock",
+          "pdm.toml",
+          ".pdm-python"
+        ]
+      },
+      {
+        "icon": "icons/coala.svg",
+        "extensions": [
+          "coarc",
+          "coafile"
+        ]
+      },
+      {
+        "icon": "icons/dinophp.svg",
+        "extensions": [
+          "bubble",
+          "html.bubble",
+          "php.bubble"
+        ]
+      },
+      {
+        "icon": "icons/teal.svg",
+        "extensions": [
+          "tl"
+        ]
+      },
+      {
+        "icon": "icons/template.svg",
+        "extensions": [
+          "template"
+        ]
+      },
+      {
+        "icon": "icons/shader.svg",
+        "extensions": [
+          "glsl",
+          "vert",
+          "tesc",
+          "tese",
+          "geom",
+          "frag",
+          "comp",
+          "rgen",
+          "rint",
+          "rahit",
+          "rchit",
+          "rmiss",
+          "rcall",
+          "vert.glsl",
+          "tesc.glsl",
+          "tese.glsl",
+          "geom.glsl",
+          "frag.glsl",
+          "comp.glsl",
+          "rgen.glsl",
+          "rint.glsl",
+          "rahit.glsl",
+          "rchit.glsl",
+          "rmiss.glsl",
+          "rcall.glsl",
+          "vertex.glsl",
+          "geometry.glsl",
+          "fragment.glsl",
+          "compute.glsl",
+          "ts.glsl",
+          "gs.glsl",
+          "vs.glsl",
+          "fs.glsl",
+          "shader",
+          "vertexshader",
+          "fragmentshader",
+          "geometryshader",
+          "computeshader",
+          "hlsl",
+          "pixel.hlsl",
+          "geometry.hlsl",
+          "compute.hlsl",
+          "tessellation.hlsl",
+          "px.hlsl",
+          "geom.hlsl",
+          "comp.hlsl",
+          "tess.hlsl",
+          "wgsl",
+          "spv",
+          "slang",
+          "cginc",
+          "compute",
+          "fx",
+          "fxh",
+          "hlsli",
+          "psh",
+          "vsh"
+        ]
+      },
+      {
+        "icon": "icons/siyuan.svg",
+        "extensions": [
+          "sy"
+        ]
+      },
+      {
+        "icon": "icons/ndst.svg",
+        "extensions": [
+          "ndst.yml",
+          "ndst.yaml",
+          "ndst.json"
+        ]
+      },
+      {
+        "icon": "icons/tobi.svg",
+        "extensions": [
+          "tobi"
+        ]
+      },
+      {
+        "icon": "icons/gleam.svg",
+        "extensions": [
+          "gleam"
+        ],
+        "fileNames": [
+          "gleam.toml"
+        ]
+      },
+      {
+        "icon": "icons/steadybit.svg",
+        "extensions": [
+          "steadybit.yml",
+          "steadybit.yaml"
+        ],
+        "fileNames": [
+          ".steadybit.yml",
+          "steadybit.yml",
+          ".steadybit.yaml",
+          "steadybit.yaml"
+        ]
+      },
+      {
+        "icon": "icons/capnp.svg",
+        "extensions": [
+          "capnp"
+        ]
+      },
+      {
+        "icon": "icons/tree.svg",
+        "extensions": [
+          "tree"
+        ]
+      },
+      {
+        "icon": "icons/cadence.svg",
+        "extensions": [
+          "cdc"
+        ]
+      },
+      {
+        "icon": "icons/openapi_light.svg",
+        "extensions": [
+          "openapi.json",
+          "openapi.yml",
+          "openapi.yaml"
+        ],
+        "fileNames": [
+          "openapi.json",
+          "openapi.yml",
+          "openapi.yaml"
+        ]
+      },
+      {
+        "icon": "icons/swagger.svg",
+        "extensions": [
+          "swagger.json",
+          "swagger.yml",
+          "swagger.yaml"
+        ],
+        "fileNames": [
+          "swagger.json",
+          "swagger.yml",
+          "swagger.yaml"
+        ]
+      },
+      {
+        "icon": "icons/antlr.svg",
+        "extensions": [
+          "g4"
+        ]
+      },
+      {
+        "icon": "icons/stylable.svg",
+        "extensions": [
+          "st.css"
+        ]
+      },
+      {
+        "icon": "icons/pinejs.svg",
+        "extensions": [
+          "pine"
+        ]
+      },
+      {
+        "icon": "icons/taskfile.svg",
+        "extensions": [
+          "taskfile.yml",
+          "taskfile.yaml"
+        ],
+        "fileNames": [
+          "taskfile.yml",
+          "taskfile.yaml",
+          "taskfile.dist.yml",
+          "taskfile.dist.yaml",
+          ".taskrc.yml",
+          ".taskrc.yaml",
+          "Taskfile.yml",
+          "Taskfile.yaml",
+          "Taskfile.dist.yml",
+          "Taskfile.dist.yaml"
+        ]
+      },
+      {
+        "icon": "icons/gamemaker.svg",
+        "extensions": [
+          "gml",
+          "yy",
+          "yyp",
+          "yyz"
+        ]
+      },
+      {
+        "icon": "icons/tldraw_light.svg",
+        "extensions": [
+          "tldr"
+        ]
+      },
+      {
+        "icon": "icons/typst.svg",
+        "extensions": [
+          "typ"
+        ],
+        "fileNames": [
+          "typst.toml"
+        ]
+      },
+      {
+        "icon": "icons/mermaid.svg",
+        "extensions": [
+          "mmd",
+          "mermaid"
+        ]
+      },
+      {
+        "icon": "icons/mojo.svg",
+        "extensions": [
+          "mojo",
+          "🔥"
+        ]
+      },
+      {
+        "icon": "icons/roblox.svg",
+        "extensions": [
+          "rbxl",
+          "rbxlx",
+          "rbxm",
+          "rbxmx"
+        ]
+      },
+      {
+        "icon": "icons/luau.svg",
+        "extensions": [
+          "luau"
+        ],
+        "fileNames": [
+          ".luaurc"
+        ]
+      },
+      {
+        "icon": "icons/rbxmk.svg",
+        "extensions": [
+          "rbxmk.lua",
+          "rbxmk.luau"
+        ]
+      },
+      {
+        "icon": "icons/spwn.svg",
+        "extensions": [
+          "spwn"
+        ]
+      },
+      {
+        "icon": "icons/templ.svg",
+        "extensions": [
+          "templ"
+        ]
+      },
+      {
+        "icon": "icons/chrome.svg",
+        "extensions": [
+          "crx"
+        ]
+      },
+      {
+        "icon": "icons/stan.svg",
+        "extensions": [
+          "stan"
+        ]
+      },
+      {
+        "icon": "icons/abap.svg",
+        "extensions": [
+          "abap",
+          "acds",
+          "asddls"
+        ]
+      },
+      {
+        "icon": "icons/lottie.svg",
+        "extensions": [
+          "lottie"
+        ]
+      },
+      {
+        "icon": "icons/apps-script.svg",
+        "extensions": [
+          "gs"
+        ]
+      },
+      {
+        "icon": "icons/garden.svg",
+        "extensions": [
+          "garden.yml",
+          "garden.yaml"
+        ],
+        "fileNames": [
+          "garden.yml",
+          "garden.yaml",
+          "project.garden.yml",
+          "project.garden.yaml",
+          ".gardenignore"
+        ]
+      },
+      {
+        "icon": "icons/pkl.svg",
+        "extensions": [
+          "pkl"
+        ],
+        "fileNames": [
+          "PklProject",
+          "PklProject.deps.json",
+          "pklproject",
+          "pklproject.deps.json"
+        ]
+      },
+      {
+        "icon": "icons/kcl.svg",
+        "extensions": [
+          "k"
+        ],
+        "fileNames": [
+          "kcl.mod",
+          "kcl.yaml",
+          "kcl.yml"
+        ]
+      },
+      {
+        "icon": "icons/verified.svg",
+        "extensions": [
+          "sigstore.json"
+        ]
+      },
+      {
+        "icon": "icons/bruno.svg",
+        "extensions": [
+          "bru"
+        ]
+      },
+      {
+        "icon": "icons/cairo.svg",
+        "extensions": [
+          "cairo"
+        ]
+      },
+      {
+        "icon": "icons/grafana-alloy.svg",
+        "extensions": [
+          "alloy"
+        ]
+      },
+      {
+        "icon": "icons/freemarker.svg",
+        "extensions": [
+          "ftl"
+        ]
+      },
+      {
+        "icon": "icons/tsil.svg",
+        "extensions": [
+          "ц"
+        ]
+      },
+      {
+        "icon": "icons/tape.svg",
+        "extensions": [
+          "tape"
+        ]
+      },
+      {
+        "icon": "icons/hurl.svg",
+        "extensions": [
+          "hurl"
+        ]
+      },
+      {
+        "icon": "icons/cds.svg",
+        "extensions": [
+          "cds"
+        ]
+      },
+      {
+        "icon": "icons/verse_light.svg",
+        "extensions": [
+          "verse"
+        ]
+      },
+      {
+        "icon": "icons/sway.svg",
+        "extensions": [
+          "sw"
+        ]
+      },
+      {
+        "icon": "icons/zeabur_light.svg",
+        "extensions": [
+          "zeabur"
+        ],
+        "fileNames": [
+          "zeabur.json",
+          "zeabur.jsonc",
+          "zeabur.json5",
+          "zeabur.yaml",
+          "zeabur.yml",
+          "zeabur.toml"
+        ]
+      },
+      {
+        "icon": "icons/bench-ts.svg",
+        "extensions": [
+          "bench.ts",
+          "bench.cts",
+          "bench.mts"
+        ]
+      },
+      {
+        "icon": "icons/bench-jsx.svg",
+        "extensions": [
+          "bench.jsx",
+          "bench.tsx"
+        ]
+      },
+      {
+        "icon": "icons/bench-js.svg",
+        "extensions": [
+          "bench.js",
+          "bench.cjs",
+          "bench.mjs"
+        ]
+      },
+      {
+        "icon": "icons/controller.svg",
+        "extensions": [
+          "controller.js",
+          "controller.ts"
+        ]
+      },
+      {
+        "icon": "icons/subtitles.svg",
+        "extensions": [
+          "srt",
+          "ssa",
+          "ttml",
+          "sbv",
+          "dfxp",
+          "vtt",
+          "sub",
+          "ass"
+        ]
+      },
+      {
+        "icon": "icons/beancount.svg",
+        "extensions": [
+          "beancount",
+          "bean"
+        ]
+      },
+      {
+        "icon": "icons/epub.svg",
+        "extensions": [
+          "epub"
+        ]
+      },
+      {
+        "icon": "icons/regedit.svg",
+        "extensions": [
+          "reg"
+        ]
+      },
+      {
+        "icon": "icons/gnuplot.svg",
+        "extensions": [
+          "gnu",
+          "gnuplot",
+          "gp",
+          "gpi",
+          "plt",
+          "plot"
+        ]
+      },
+      {
+        "icon": "icons/snakemake.svg",
+        "extensions": [
+          "smk",
+          "snakemake"
+        ],
+        "fileNames": [
+          "Snakefile",
+          "snakefile"
+        ]
+      },
+      {
+        "icon": "icons/coloredpetrinets.svg",
+        "extensions": [
+          "cpn",
+          "pnml"
+        ]
+      },
+      {
+        "icon": "icons/pytorch.svg",
+        "extensions": [
+          "pt",
+          "pth",
+          "pwf"
+        ]
+      },
+      {
+        "icon": "icons/blender.svg",
+        "extensions": [
+          "blend",
+          "blend1",
+          "blend2"
+        ]
+      },
+      {
+        "icon": "icons/vanilla-extract.svg",
+        "extensions": [
+          "css.ts",
+          "css.js",
+          "css.cjs",
+          "css.mjs",
+          "css.tsx",
+          "css.jsx"
+        ]
+      },
+      {
+        "icon": "icons/toc.svg",
+        "extensions": [
+          "toc"
+        ]
+      },
+      {
+        "icon": "icons/cue.svg",
+        "extensions": [
+          "cue"
+        ]
+      },
+      {
+        "icon": "icons/lean.svg",
+        "extensions": [
+          "lean"
+        ]
+      },
+      {
+        "icon": "icons/salt.svg",
+        "extensions": [
+          "sls"
+        ]
+      },
+      {
+        "icon": "icons/macaulay2.svg",
+        "extensions": [
+          "m2"
+        ]
+      },
+      {
+        "icon": "icons/uiua.svg",
+        "extensions": [
+          "ua"
+        ]
+      },
+      {
+        "icon": "icons/skill.svg",
+        "extensions": [
+          "skill.md",
+          "skills.md"
+        ],
+        "fileNames": [
+          "skill.md"
+        ]
+      },
+      {
+        "icon": "icons/instructions.svg",
+        "extensions": [
+          "instructions.md",
+          "instruction.md"
+        ],
+        "fileNames": [
+          "instructions.md",
+          "instruction.md"
+        ]
+      },
+      {
+        "icon": "icons/mrpack.svg",
+        "extensions": [
+          "mrpack"
+        ]
+      },
+      {
+        "icon": "icons/peg.svg",
+        "extensions": [
+          "peg",
+          "cleanpeg",
+          "pegjs",
+          "pest",
+          "gram"
+        ]
+      },
+      {
+        "icon": "icons/just.svg",
+        "fileNames": [
+          "justfile",
+          ".justfile",
+          "Justfile"
+        ]
+      },
+      {
+        "icon": "icons/playwright.svg",
+        "fileNames": [
+          "playwright.config.js",
+          "playwright.config.cjs",
+          "playwright.config.mjs",
+          "playwright.config.ts",
+          "playwright.config.cts",
+          "playwright.config.mts",
+          "playwright.config.base.js",
+          "playwright.config.base.cjs",
+          "playwright.config.base.mjs",
+          "playwright.config.base.ts",
+          "playwright.config.base.cts",
+          "playwright.config.base.mts",
+          "playwright-ct.config.js",
+          "playwright-ct.config.cjs",
+          "playwright-ct.config.mjs",
+          "playwright-ct.config.ts",
+          "playwright-ct.config.cts",
+          "playwright-ct.config.mts"
+        ]
+      },
+      {
+        "icon": "icons/rocket.svg",
+        "fileNames": [
+          ".release-it.json",
+          ".release-it.ts",
+          ".release-it.js",
+          ".release-it.cjs",
+          ".release-it.yaml",
+          ".release-it.yml",
+          ".release-it.toml",
+          "release.toml",
+          "release-plz.toml",
+          ".release-plz.toml"
+        ]
+      },
+      {
+        "icon": "icons/typedoc.svg",
+        "fileNames": [
+          "typedoc.js",
+          "typedoc.json"
+        ]
+      },
+      {
+        "icon": "icons/markdoc-config.svg",
+        "fileNames": [
+          "markdoc.config.js",
+          "markdoc.config.mjs",
+          "markdoc.config.cjs",
+          "markdoc.config.ts",
+          "markdoc.config.mts",
+          "markdoc.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/astro-config.svg",
+        "fileNames": [
+          "astro.config.js",
+          "astro.config.mjs",
+          "astro.config.cjs",
+          "astro.config.ts",
+          "astro.config.cts",
+          "astro.config.mts"
+        ]
+      },
+      {
+        "icon": "icons/go-mod.svg",
+        "fileNames": [
+          "go.mod",
+          "go.sum",
+          "go.work",
+          "go.work.sum"
+        ]
+      },
+      {
+        "icon": "icons/ruff.svg",
+        "fileNames": [
+          "ruff.toml",
+          ".ruff.toml"
+        ]
+      },
+      {
+        "icon": "icons/uv.svg",
+        "fileNames": [
+          "uv.toml",
+          ".uv.toml",
+          "uv.lock"
+        ]
+      },
+      {
+        "icon": "icons/scons_light.svg",
+        "fileNames": [
+          "sconstruct",
+          "sconscript",
+          "scsub"
+        ]
+      },
+      {
+        "icon": "icons/license.svg",
+        "fileNames": [
+          "copying",
+          "copying.md",
+          "copying.rst",
+          "copying.txt",
+          "copyright",
+          "copyright.md",
+          "copyright.rst",
+          "copyright.txt",
+          "license",
+          "license-agpl",
+          "license-apache",
+          "license-bsd",
+          "license-mit",
+          "license-gpl",
+          "license-lgpl",
+          "license.md",
+          "license.rst",
+          "license.txt",
+          "licence",
+          "licence-agpl",
+          "licence-apache",
+          "licence-bsd",
+          "licence-mit",
+          "licence-gpl",
+          "licence-lgpl",
+          "licence.md",
+          "licence.rst",
+          "licence.txt",
+          "COPYING",
+          "COPYING.md",
+          "COPYING.rst",
+          "COPYING.txt",
+          "LICENSE",
+          "License",
+          "LICENSE.md",
+          "License.md",
+          "LICENSE.rst",
+          "License.rst",
+          "LICENSE.txt",
+          "License.txt"
+        ]
+      },
+      {
+        "icon": "icons/unlicense.svg",
+        "fileNames": [
+          "unlicense",
+          "unlicense.txt"
+        ]
+      },
+      {
+        "icon": "icons/keystatic.svg",
+        "fileNames": [
+          "keystatic.config.tsx",
+          "keystatic.config.ts",
+          "keystatic.config.jsx",
+          "keystatic.config.js"
+        ]
+      },
+      {
+        "icon": "icons/gemfile.svg",
+        "fileNames": [
+          "gemfile",
+          "Gemfile"
+        ]
+      },
+      {
+        "icon": "icons/rubocop_light.svg",
+        "fileNames": [
+          ".rubocop.yml",
+          ".rubocop-todo.yml",
+          ".rubocop_todo.yml"
+        ]
+      },
+      {
+        "icon": "icons/rspec.svg",
+        "fileNames": [
+          ".rspec"
+        ]
+      },
+      {
+        "icon": "icons/latexmk.svg",
+        "fileNames": [
+          ".latexmkrc",
+          "latexmkrc"
+        ]
+      },
+      {
+        "icon": "icons/happo.svg",
+        "fileNames": [
+          ".happo.js",
+          ".happo.mjs",
+          ".happo.cjs"
+        ]
+      },
+      {
+        "icon": "icons/chromatic.svg",
+        "fileNames": [
+          "chromatic.config.json"
+        ]
+      },
+      {
+        "icon": "icons/semgrep.svg",
+        "fileNames": [
+          "semgrep.yml",
+          ".semgrepignore"
+        ]
+      },
+      {
+        "icon": "icons/vue-config.svg",
+        "fileNames": [
+          "vue.config.js",
+          "vue.config.cjs",
+          "vue.config.mjs",
+          "vue.config.ts",
+          "vetur.config.js",
+          "vetur.config.ts",
+          "volar.config.js",
+          ".vuerc"
+        ]
+      },
+      {
+        "icon": "icons/nuxt.svg",
+        "fileNames": [
+          "nuxt.config.js",
+          "nuxt.config.ts",
+          ".nuxtignore",
+          ".nuxtrc"
+        ]
+      },
+      {
+        "icon": "icons/harmonix.svg",
+        "fileNames": [
+          "harmonix.config.js",
+          "harmonix.config.ts"
+        ]
+      },
+      {
+        "icon": "icons/vercel_light.svg",
+        "fileNames": [
+          "vercel.json",
+          "vercel.ts",
+          ".vercelignore",
+          "now.json",
+          ".nowignore"
+        ]
+      },
+      {
+        "icon": "icons/liara.svg",
+        "fileNames": [
+          "liara.json",
+          ".liaraignore"
+        ]
+      },
+      {
+        "icon": "icons/verdaccio.svg",
+        "fileNames": [
+          "verdaccio.yml"
+        ]
+      },
+      {
+        "icon": "icons/payload_light.svg",
+        "fileNames": [
+          "payload.config.js",
+          "payload.config.mjs",
+          "payload.config.ts",
+          "payload.config.mts"
+        ]
+      },
+      {
+        "icon": "icons/next_light.svg",
+        "fileNames": [
+          "next.config.js",
+          "next.config.mjs",
+          "next.config.ts",
+          "next.config.mts"
+        ]
+      },
+      {
+        "icon": "icons/remark.svg",
+        "fileNames": [
+          ".remarkrc",
+          ".remarkrc.cjs",
+          ".remarkrc.js",
+          ".remarkrc.json",
+          ".remarkrc.mjs",
+          ".remarkrc.yaml",
+          ".remarkrc.yml",
+          ".remarkignore"
+        ]
+      },
+      {
+        "icon": "icons/remix_light.svg",
+        "fileNames": [
+          "remix.config.js",
+          "remix.config.ts"
+        ]
+      },
+      {
+        "icon": "icons/posthtml.svg",
+        "fileNames": [
+          ".posthtmlrc",
+          ".posthtmlrc.json",
+          ".posthtmlrc.jsonc",
+          ".posthtmlrc.json5",
+          ".posthtmlrc.yaml",
+          ".posthtmlrc.yml",
+          ".posthtmlrc.toml",
+          ".posthtmlrc.js",
+          ".posthtmlrc.mjs",
+          ".posthtmlrc.cjs",
+          ".posthtmlrc.ts",
+          ".posthtmlrc.mts",
+          ".posthtmlrc.cts",
+          "posthtml.config.json",
+          "posthtml.config.jsonc",
+          "posthtml.config.json5",
+          "posthtml.config.yaml",
+          "posthtml.config.yml",
+          "posthtml.config.toml",
+          "posthtml.config.js",
+          "posthtml.config.mjs",
+          "posthtml.config.cjs",
+          "posthtml.config.ts",
+          "posthtml.config.mts",
+          "posthtml.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/webpack.svg",
+        "fileNames": [
+          "webpack.base.js",
+          "webpack.base.mjs",
+          "webpack.base.cjs",
+          "webpack.base.ts",
+          "webpack.base.mts",
+          "webpack.base.cts",
+          "webpack.client.js",
+          "webpack.client.mjs",
+          "webpack.client.cjs",
+          "webpack.client.ts",
+          "webpack.client.mts",
+          "webpack.client.cts",
+          "webpack.common.js",
+          "webpack.common.mjs",
+          "webpack.common.cjs",
+          "webpack.common.ts",
+          "webpack.common.mts",
+          "webpack.common.cts",
+          "webpack.config.babel.js",
+          "webpack.config.babel.mjs",
+          "webpack.config.babel.cjs",
+          "webpack.config.babel.ts",
+          "webpack.config.babel.mts",
+          "webpack.config.babel.cts",
+          "webpack.config.base.babel.js",
+          "webpack.config.base.babel.mjs",
+          "webpack.config.base.babel.cjs",
+          "webpack.config.base.babel.ts",
+          "webpack.config.base.babel.mts",
+          "webpack.config.base.babel.cts",
+          "webpack.config.base.js",
+          "webpack.config.base.mjs",
+          "webpack.config.base.cjs",
+          "webpack.config.base.ts",
+          "webpack.config.base.mts",
+          "webpack.config.base.cts",
+          "webpack.config.client.js",
+          "webpack.config.client.mjs",
+          "webpack.config.client.cjs",
+          "webpack.config.client.ts",
+          "webpack.config.client.mts",
+          "webpack.config.client.cts",
+          "webpack.config.common.babel.js",
+          "webpack.config.common.babel.mjs",
+          "webpack.config.common.babel.cjs",
+          "webpack.config.common.babel.ts",
+          "webpack.config.common.babel.mts",
+          "webpack.config.common.babel.cts",
+          "webpack.config.common.js",
+          "webpack.config.common.mjs",
+          "webpack.config.common.cjs",
+          "webpack.config.common.ts",
+          "webpack.config.common.mts",
+          "webpack.config.common.cts",
+          "webpack.config.dev.babel.js",
+          "webpack.config.dev.babel.mjs",
+          "webpack.config.dev.babel.cjs",
+          "webpack.config.dev.babel.ts",
+          "webpack.config.dev.babel.mts",
+          "webpack.config.dev.babel.cts",
+          "webpack.config.dev.js",
+          "webpack.config.dev.mjs",
+          "webpack.config.dev.cjs",
+          "webpack.config.dev.ts",
+          "webpack.config.dev.mts",
+          "webpack.config.dev.cts",
+          "webpack.config.main.js",
+          "webpack.config.main.mjs",
+          "webpack.config.main.cjs",
+          "webpack.config.main.ts",
+          "webpack.config.main.mts",
+          "webpack.config.main.cts",
+          "webpack.config.prod.babel.js",
+          "webpack.config.prod.babel.mjs",
+          "webpack.config.prod.babel.cjs",
+          "webpack.config.prod.babel.ts",
+          "webpack.config.prod.babel.mts",
+          "webpack.config.prod.babel.cts",
+          "webpack.config.prod.js",
+          "webpack.config.prod.mjs",
+          "webpack.config.prod.cjs",
+          "webpack.config.prod.ts",
+          "webpack.config.prod.mts",
+          "webpack.config.prod.cts",
+          "webpack.config.production.babel.js",
+          "webpack.config.production.babel.mjs",
+          "webpack.config.production.babel.cjs",
+          "webpack.config.production.babel.ts",
+          "webpack.config.production.babel.mts",
+          "webpack.config.production.babel.cts",
+          "webpack.config.production.js",
+          "webpack.config.production.mjs",
+          "webpack.config.production.cjs",
+          "webpack.config.production.ts",
+          "webpack.config.production.mts",
+          "webpack.config.production.cts",
+          "webpack.config.renderer.js",
+          "webpack.config.renderer.mjs",
+          "webpack.config.renderer.cjs",
+          "webpack.config.renderer.ts",
+          "webpack.config.renderer.mts",
+          "webpack.config.renderer.cts",
+          "webpack.config.server.js",
+          "webpack.config.server.mjs",
+          "webpack.config.server.cjs",
+          "webpack.config.server.ts",
+          "webpack.config.server.mts",
+          "webpack.config.server.cts",
+          "webpack.config.staging.babel.js",
+          "webpack.config.staging.babel.mjs",
+          "webpack.config.staging.babel.cjs",
+          "webpack.config.staging.babel.ts",
+          "webpack.config.staging.babel.mts",
+          "webpack.config.staging.babel.cts",
+          "webpack.config.staging.js",
+          "webpack.config.staging.mjs",
+          "webpack.config.staging.cjs",
+          "webpack.config.staging.ts",
+          "webpack.config.staging.mts",
+          "webpack.config.staging.cts",
+          "webpack.config.test.js",
+          "webpack.config.test.mjs",
+          "webpack.config.test.cjs",
+          "webpack.config.test.ts",
+          "webpack.config.test.mts",
+          "webpack.config.test.cts",
+          "webpack.config.vendor.production.js",
+          "webpack.config.vendor.production.mjs"
+        ]
+      },
+      {
+        "icon": "icons/webpack.svg",
+        "fileNames": [
+          "webpack.config.vendor.production.cjs",
+          "webpack.config.vendor.production.ts",
+          "webpack.config.vendor.production.mts",
+          "webpack.config.vendor.production.cts",
+          "webpack.config.vendor.js",
+          "webpack.config.vendor.mjs",
+          "webpack.config.vendor.cjs",
+          "webpack.config.vendor.ts",
+          "webpack.config.vendor.mts",
+          "webpack.config.vendor.cts",
+          "webpack.config.js",
+          "webpack.config.mjs",
+          "webpack.config.cjs",
+          "webpack.config.ts",
+          "webpack.config.mts",
+          "webpack.config.cts",
+          "webpack.dev.js",
+          "webpack.dev.mjs",
+          "webpack.dev.cjs",
+          "webpack.dev.ts",
+          "webpack.dev.mts",
+          "webpack.dev.cts",
+          "webpack.development.js",
+          "webpack.development.mjs",
+          "webpack.development.cjs",
+          "webpack.development.ts",
+          "webpack.development.mts",
+          "webpack.development.cts",
+          "webpack.dist.js",
+          "webpack.dist.mjs",
+          "webpack.dist.cjs",
+          "webpack.dist.ts",
+          "webpack.dist.mts",
+          "webpack.dist.cts",
+          "webpack.mix.js",
+          "webpack.mix.mjs",
+          "webpack.mix.cjs",
+          "webpack.mix.ts",
+          "webpack.mix.mts",
+          "webpack.mix.cts",
+          "webpack.prod.config.js",
+          "webpack.prod.config.mjs",
+          "webpack.prod.config.cjs",
+          "webpack.prod.config.ts",
+          "webpack.prod.config.mts",
+          "webpack.prod.config.cts",
+          "webpack.prod.js",
+          "webpack.prod.mjs",
+          "webpack.prod.cjs",
+          "webpack.prod.ts",
+          "webpack.prod.mts",
+          "webpack.prod.cts",
+          "webpack.production.js",
+          "webpack.production.mjs",
+          "webpack.production.cjs",
+          "webpack.production.ts",
+          "webpack.production.mts",
+          "webpack.production.cts",
+          "webpack.server.js",
+          "webpack.server.mjs",
+          "webpack.server.cjs",
+          "webpack.server.ts",
+          "webpack.server.mts",
+          "webpack.server.cts",
+          "webpack.test.js",
+          "webpack.test.mjs",
+          "webpack.test.cjs",
+          "webpack.test.ts",
+          "webpack.test.mts",
+          "webpack.test.cts",
+          "webpack.js",
+          "webpack.mjs",
+          "webpack.cjs",
+          "webpack.ts",
+          "webpack.mts",
+          "webpack.cts",
+          "webpackfile.js",
+          "webpackfile.mjs",
+          "webpackfile.cjs",
+          "webpackfile.ts",
+          "webpackfile.mts",
+          "webpackfile.cts",
+          "webpack.config.coffee"
+        ]
+      },
+      {
+        "icon": "icons/rstack.svg",
+        "fileNames": [
+          "rstack.config.js",
+          "rstack.config.mjs",
+          "rstack.config.cjs",
+          "rstack.config.ts",
+          "rstack.config.mts",
+          "rstack.config.cts",
+          "rspack.config.js",
+          "rspack.config.mjs",
+          "rspack.config.cjs",
+          "rspack.config.ts",
+          "rspack.config.mts",
+          "rspack.config.cts",
+          "rsbuild.config.js",
+          "rsbuild.config.mjs",
+          "rsbuild.config.cjs",
+          "rsbuild.config.ts",
+          "rsbuild.config.mts",
+          "rsbuild.config.cts",
+          "rslib.config.js",
+          "rslib.config.mjs",
+          "rslib.config.cjs",
+          "rslib.config.ts",
+          "rslib.config.mts",
+          "rslib.config.cts",
+          "rstest.config.js",
+          "rstest.config.mjs",
+          "rstest.config.cjs",
+          "rstest.config.ts",
+          "rstest.config.mts",
+          "rstest.config.cts",
+          "rspress.config.js",
+          "rspress.config.mjs",
+          "rspress.config.cjs",
+          "rspress.config.ts",
+          "rspress.config.mts",
+          "rspress.config.cts",
+          "rslint.config.js",
+          "rslint.config.mjs",
+          "rslint.config.cjs",
+          "rslint.config.ts",
+          "rslint.config.mts",
+          "rslint.config.cts",
+          "rslint.json",
+          "rslint.jsonc"
+        ]
+      },
+      {
+        "icon": "icons/lynx.svg",
+        "fileNames": [
+          "lynx.config.js",
+          "lynx.config.mjs",
+          "lynx.config.cjs",
+          "lynx.config.ts",
+          "lynx.config.mts",
+          "lynx.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/ionic.svg",
+        "fileNames": [
+          "ionic.config.json",
+          ".io-config.json"
+        ]
+      },
+      {
+        "icon": "icons/gulp.svg",
+        "fileNames": [
+          "gulpfile.js",
+          "gulpfile.mjs",
+          "gulpfile.ts",
+          "gulpfile.cts",
+          "gulpfile.mts",
+          "gulpfile.babel.js",
+          "gulpfile.cjs"
+        ]
+      },
+      {
+        "icon": "icons/nodejs.svg",
+        "fileNames": [
+          "package.json",
+          "package-lock.json",
+          ".nvmrc",
+          ".esmrc",
+          ".node-version"
+        ]
+      },
+      {
+        "icon": "icons/npm.svg",
+        "fileNames": [
+          ".npmignore",
+          ".npmrc"
+        ]
+      },
+      {
+        "icon": "icons/yarn.svg",
+        "fileNames": [
+          ".yarnrc",
+          "yarn.lock",
+          ".yarnclean",
+          ".yarn-integrity",
+          "yarn-error.log",
+          ".yarnrc.yml",
+          ".yarnrc.yaml"
+        ]
+      },
+      {
+        "icon": "icons/turborepo_light.svg",
+        "fileNames": [
+          "turbo.json",
+          "turbo.jsonc"
+        ]
+      },
+      {
+        "icon": "icons/babel.svg",
+        "fileNames": [
+          ".babelrc",
+          ".babelrc.json",
+          ".babelrc.jsonc",
+          ".babelrc.json5",
+          ".babelrc.yaml",
+          ".babelrc.yml",
+          ".babelrc.toml",
+          ".babelrc.js",
+          ".babelrc.mjs",
+          ".babelrc.cjs",
+          ".babelrc.ts",
+          ".babelrc.mts",
+          ".babelrc.cts",
+          "babel.config.json",
+          "babel.config.jsonc",
+          "babel.config.json5",
+          "babel.config.yaml",
+          "babel.config.yml",
+          "babel.config.toml",
+          "babel.config.js",
+          "babel.config.mjs",
+          "babel.config.cjs",
+          "babel.config.ts",
+          "babel.config.mts",
+          "babel.config.cts",
+          ".babel-plugin-macrosrc",
+          ".babel-plugin-macrosrc.json",
+          ".babel-plugin-macrosrc.jsonc",
+          ".babel-plugin-macrosrc.json5",
+          ".babel-plugin-macrosrc.yaml",
+          ".babel-plugin-macrosrc.yml",
+          ".babel-plugin-macrosrc.toml",
+          ".babel-plugin-macrosrc.js",
+          ".babel-plugin-macrosrc.mjs",
+          ".babel-plugin-macrosrc.cjs",
+          ".babel-plugin-macrosrc.ts",
+          ".babel-plugin-macrosrc.mts",
+          ".babel-plugin-macrosrc.cts",
+          "babel-plugin-macros.config.json",
+          "babel-plugin-macros.config.jsonc",
+          "babel-plugin-macros.config.json5",
+          "babel-plugin-macros.config.yaml",
+          "babel-plugin-macros.config.yml",
+          "babel-plugin-macros.config.toml",
+          "babel-plugin-macros.config.js",
+          "babel-plugin-macros.config.mjs",
+          "babel-plugin-macros.config.cjs",
+          "babel-plugin-macros.config.ts",
+          "babel-plugin-macros.config.mts",
+          "babel-plugin-macros.config.cts",
+          "babel-transform.js"
+        ]
+      },
+      {
+        "icon": "icons/blitz.svg",
+        "fileNames": [
+          "blitz.config.js",
+          "blitz.config.ts",
+          ".blitz.config.compiled.js"
+        ]
+      },
+      {
+        "icon": "icons/contributing.svg",
+        "fileNames": [
+          "contributing.md",
+          "contributing.rst",
+          "contributing.txt",
+          "contributing",
+          "CONTRIBUTING.md",
+          "Contributing.md",
+          "CONTRIBUTING.rst",
+          "Contributing.rst",
+          "CONTRIBUTING.txt",
+          "Contributing.txt",
+          "CONTRIBUTING",
+          "Contributing"
+        ]
+      },
+      {
+        "icon": "icons/readme.svg",
+        "fileNames": [
+          "readme.md",
+          "readme.rst",
+          "readme.txt",
+          "readme",
+          "README.md",
+          "Readme.md",
+          "README.rst",
+          "Readme.rst",
+          "README.txt",
+          "Readme.txt",
+          "README",
+          "Readme"
+        ]
+      },
+      {
+        "icon": "icons/changelog.svg",
+        "fileNames": [
+          "changelog",
+          "changelog.md",
+          "changelog.rst",
+          "changelog.txt",
+          "changes",
+          "changes.md",
+          "changes.rst",
+          "changes.txt",
+          "CHANGELOG",
+          "Changelog",
+          "CHANGELOG.md",
+          "Changelog.md",
+          "CHANGELOG.rst",
+          "Changelog.rst",
+          "CHANGELOG.txt",
+          "Changelog.txt"
+        ]
+      },
+      {
+        "icon": "icons/architecture.svg",
+        "fileNames": [
+          "architecture.md",
+          "architecture.rst",
+          "architecture.txt",
+          "architecture"
+        ]
+      },
+      {
+        "icon": "icons/credits.svg",
+        "fileNames": [
+          "credits.md",
+          "credits.rst",
+          "credits.txt",
+          "credits"
+        ]
+      },
+      {
+        "icon": "icons/authors.svg",
+        "fileNames": [
+          "authors.md",
+          "authors.rst",
+          "authors.txt",
+          "authors",
+          "contributors.md",
+          "contributors.rst",
+          "contributors.txt",
+          "contributors",
+          "AUTHORS.md",
+          "Authors.md",
+          "AUTHORS.rst",
+          "Authors.rst",
+          "AUTHORS.txt",
+          "Authors.txt",
+          "AUTHORS",
+          "Authors"
+        ]
+      },
+      {
+        "icon": "icons/flow.svg",
+        "fileNames": [
+          ".flowconfig"
+        ]
+      },
+      {
+        "icon": "icons/favicon.svg",
+        "fileNames": [
+          "favicon.ico"
+        ]
+      },
+      {
+        "icon": "icons/karma.svg",
+        "fileNames": [
+          "karma.conf.js",
+          "karma.conf.ts",
+          "karma.conf.coffee",
+          "karma.config.js",
+          "karma.config.ts",
+          "karma-main.js",
+          "karma-main.ts"
+        ]
+      },
+      {
+        "icon": "icons/bithound.svg",
+        "fileNames": [
+          ".bithoundrc"
+        ]
+      },
+      {
+        "icon": "icons/svgo.svg",
+        "fileNames": [
+          "svgo.config.js",
+          "svgo.config.cjs",
+          "svgo.config.mjs"
+        ]
+      },
+      {
+        "icon": "icons/appveyor.svg",
+        "fileNames": [
+          ".appveyor.yml",
+          "appveyor.yml"
+        ]
+      },
+      {
+        "icon": "icons/travis.svg",
+        "fileNames": [
+          ".travis.yml"
+        ]
+      },
+      {
+        "icon": "icons/codecov.svg",
+        "fileNames": [
+          ".codecov.yml",
+          "codecov.yml",
+          ".codecov.yaml",
+          "codecov.yaml"
+        ]
+      },
+      {
+        "icon": "icons/sonarcloud.svg",
+        "fileNames": [
+          "sonar-project.properties",
+          ".sonarcloud.properties",
+          "sonarcloud.yaml",
+          "SonarQube.Analysis.xml",
+          "sonarqube.analysis.xml"
+        ]
+      },
+      {
+        "icon": "icons/protractor.svg",
+        "fileNames": [
+          "protractor.conf.js",
+          "protractor.conf.ts",
+          "protractor.conf.coffee",
+          "protractor.config.js",
+          "protractor.config.ts"
+        ]
+      },
+      {
+        "icon": "icons/fusebox.svg",
+        "fileNames": [
+          "fuse.js"
+        ]
+      },
+      {
+        "icon": "icons/heroku.svg",
+        "fileNames": [
+          "procfile",
+          "procfile.windows",
+          "Procfile",
+          "Procfile.windows"
+        ]
+      },
+      {
+        "icon": "icons/editorconfig.svg",
+        "fileNames": [
+          ".editorconfig",
+          ".editorconfig-checker.json",
+          ".ecrc"
+        ]
+      },
+      {
+        "icon": "icons/bower.svg",
+        "fileNames": [
+          ".bowerrc",
+          "bower.json"
+        ]
+      },
+      {
+        "icon": "icons/eslint.svg",
+        "fileNames": [
+          ".eslintrc",
+          ".eslintrc.json",
+          ".eslintrc.jsonc",
+          ".eslintrc.json5",
+          ".eslintrc.yaml",
+          ".eslintrc.yml",
+          ".eslintrc.toml",
+          ".eslintrc.js",
+          ".eslintrc.mjs",
+          ".eslintrc.cjs",
+          ".eslintrc.ts",
+          ".eslintrc.mts",
+          ".eslintrc.cts",
+          "eslint.config.json",
+          "eslint.config.jsonc",
+          "eslint.config.json5",
+          "eslint.config.yaml",
+          "eslint.config.yml",
+          "eslint.config.toml",
+          "eslint.config.js",
+          "eslint.config.mjs",
+          "eslint.config.cjs",
+          "eslint.config.ts",
+          "eslint.config.mts",
+          "eslint.config.cts",
+          ".eslintrc-md.js",
+          ".eslintrc-jsdoc.js",
+          ".eslintrc.base.json",
+          ".eslintignore",
+          ".eslintcache",
+          "eslint-options.js"
+        ]
+      },
+      {
+        "icon": "icons/conduct.svg",
+        "fileNames": [
+          "code_of_conduct.md",
+          "code_of_conduct.txt",
+          "code_of_conduct",
+          "CODE_OF_CONDUCT.md",
+          "CODE_OF_CONDUCT.txt",
+          "CODE_OF_CONDUCT"
+        ]
+      },
+      {
+        "icon": "icons/watchman.svg",
+        "fileNames": [
+          ".watchmanconfig"
+        ]
+      },
+      {
+        "icon": "icons/aurelia.svg",
+        "fileNames": [
+          "aurelia.json"
+        ]
+      },
+      {
+        "icon": "icons/auto_light.svg",
+        "fileNames": [
+          ".autorc",
+          "auto.config.js",
+          "auto.config.ts",
+          "auto-config.json",
+          "auto-config.yaml",
+          "auto-config.yml",
+          "auto-config.ts",
+          "auto-config.js"
+        ]
+      },
+      {
+        "icon": "icons/mocha.svg",
+        "fileNames": [
+          "mocha.opts",
+          ".mocharc.yml",
+          ".mocharc.yaml",
+          ".mocharc.js",
+          ".mocharc.cjs",
+          ".mocharc.json",
+          ".mocharc.jsonc"
+        ]
+      },
+      {
+        "icon": "icons/firebase.svg",
+        "fileNames": [
+          "firebase.config.js",
+          "firebase.json",
+          ".firebaserc",
+          "firestore.rules",
+          "firestore.indexes.json"
+        ]
+      },
+      {
+        "icon": "icons/rollup.svg",
+        "fileNames": [
+          "rollup.config.js",
+          "rollup.config.mjs",
+          "rollup.config.ts",
+          "rollup-config.js",
+          "rollup-config.mjs",
+          "rollup-config.ts",
+          "rollup.config.common.js",
+          "rollup.config.common.mjs",
+          "rollup.config.common.ts",
+          "rollup.config.base.js",
+          "rollup.config.base.mjs",
+          "rollup.config.base.ts",
+          "rollup.config.prod.js",
+          "rollup.config.prod.mjs",
+          "rollup.config.prod.ts",
+          "rollup.config.dev.js",
+          "rollup.config.dev.mjs",
+          "rollup.config.dev.ts",
+          "rollup.config.prod.vendor.js",
+          "rollup.config.prod.vendor.mjs",
+          "rollup.config.prod.vendor.ts"
+        ]
+      },
+      {
+        "icon": "icons/hack.svg",
+        "fileNames": [
+          ".hhconfig"
+        ]
+      },
+      {
+        "icon": "icons/hardhat.svg",
+        "fileNames": [
+          "hardhat.config.js",
+          "hardhat.config.ts"
+        ]
+      },
+      {
+        "icon": "icons/stylelint_light.svg",
+        "fileNames": [
+          ".stylelintrc",
+          ".stylelintrc.json",
+          ".stylelintrc.jsonc",
+          ".stylelintrc.json5",
+          ".stylelintrc.yaml",
+          ".stylelintrc.yml",
+          ".stylelintrc.toml",
+          ".stylelintrc.js",
+          ".stylelintrc.mjs",
+          ".stylelintrc.cjs",
+          ".stylelintrc.ts",
+          ".stylelintrc.mts",
+          ".stylelintrc.cts",
+          "stylelint.config.json",
+          "stylelint.config.jsonc",
+          "stylelint.config.json5",
+          "stylelint.config.yaml",
+          "stylelint.config.yml",
+          "stylelint.config.toml",
+          "stylelint.config.js",
+          "stylelint.config.mjs",
+          "stylelint.config.cjs",
+          "stylelint.config.ts",
+          "stylelint.config.mts",
+          "stylelint.config.cts",
+          ".stylelintignore",
+          ".stylelintcache"
+        ]
+      },
+      {
+        "icon": "icons/code-climate_light.svg",
+        "fileNames": [
+          ".codeclimate.yml"
+        ]
+      },
+      {
+        "icon": "icons/prettier.svg",
+        "fileNames": [
+          ".prettierrc",
+          ".prettierrc.json",
+          ".prettierrc.jsonc",
+          ".prettierrc.json5",
+          ".prettierrc.yaml",
+          ".prettierrc.yml",
+          ".prettierrc.toml",
+          ".prettierrc.js",
+          ".prettierrc.mjs",
+          ".prettierrc.cjs",
+          ".prettierrc.ts",
+          ".prettierrc.mts",
+          ".prettierrc.cts",
+          "prettier.config.json",
+          "prettier.config.jsonc",
+          "prettier.config.json5",
+          "prettier.config.yaml",
+          "prettier.config.yml",
+          "prettier.config.toml",
+          "prettier.config.js",
+          "prettier.config.mjs",
+          "prettier.config.cjs",
+          "prettier.config.ts",
+          "prettier.config.mts",
+          "prettier.config.cts",
+          ".prettierignore"
+        ]
+      },
+      {
+        "icon": "icons/renovate.svg",
+        "fileNames": [
+          ".renovaterc",
+          ".renovaterc.json",
+          "renovate-config.json",
+          "renovate.json",
+          "renovate.json5"
+        ]
+      },
+      {
+        "icon": "icons/apollo.svg",
+        "fileNames": [
+          "apollo.config.js"
+        ]
+      },
+      {
+        "icon": "icons/nodemon.svg",
+        "fileNames": [
+          "nodemon.json",
+          "nodemon-debug.json"
+        ]
+      },
+      {
+        "icon": "icons/webhint.svg",
+        "fileNames": [
+          ".hintrc"
+        ]
+      },
+      {
+        "icon": "icons/browserlist_light.svg",
+        "fileNames": [
+          "browserslist",
+          ".browserslistrc"
+        ]
+      },
+      {
+        "icon": "icons/snyk.svg",
+        "fileNames": [
+          ".snyk"
+        ]
+      },
+      {
+        "icon": "icons/opencode_light.svg",
+        "fileNames": [
+          "opencode.json",
+          "opencode.jsonc"
+        ]
+      },
+      {
+        "icon": "icons/sequelize.svg",
+        "fileNames": [
+          ".sequelizerc"
+        ]
+      },
+      {
+        "icon": "icons/gatsby.svg",
+        "fileNames": [
+          "gatsby-config.js",
+          "gatsby-config.mjs",
+          "gatsby-config.ts",
+          "gatsby-node.js",
+          "gatsby-node.mjs",
+          "gatsby-node.ts",
+          "gatsby-browser.js",
+          "gatsby-browser.tsx",
+          "gatsby-ssr.js",
+          "gatsby-ssr.tsx"
+        ]
+      },
+      {
+        "icon": "icons/wakatime_light.svg",
+        "fileNames": [
+          ".wakatime-project"
+        ]
+      },
+      {
+        "icon": "icons/circleci_light.svg",
+        "fileNames": [
+          "circle.yml"
+        ]
+      },
+      {
+        "icon": "icons/cloudfoundry.svg",
+        "fileNames": [
+          ".cfignore"
+        ]
+      },
+      {
+        "icon": "icons/grunt.svg",
+        "fileNames": [
+          "gruntfile.js",
+          "gruntfile.ts",
+          "gruntfile.cjs",
+          "gruntfile.cts",
+          "gruntfile.coffee",
+          "gruntfile.babel.js",
+          "gruntfile.babel.ts",
+          "gruntfile.babel.coffee"
+        ]
+      },
+      {
+        "icon": "icons/jest.svg",
+        "fileNames": [
+          "jest.config.js",
+          "jest.config.cjs",
+          "jest.config.mjs",
+          "jest.config.ts",
+          "jest.config.cts",
+          "jest.config.mts",
+          "jest.config.json",
+          "jest.e2e.config.js",
+          "jest.e2e.config.cjs",
+          "jest.e2e.config.mjs",
+          "jest.e2e.config.ts",
+          "jest.e2e.config.cts",
+          "jest.e2e.config.mts",
+          "jest.e2e.config.json",
+          "jest.e2e.json",
+          "jest-unit.config.js",
+          "jest-e2e.config.js",
+          "jest-e2e.config.cjs",
+          "jest-e2e.config.mjs",
+          "jest-e2e.config.ts",
+          "jest-e2e.config.cts",
+          "jest-e2e.config.mts",
+          "jest-e2e.config.json",
+          "jest-e2e.json",
+          "jest-github-actions-reporter.js",
+          "jest.setup.js",
+          "jest.setup.ts",
+          "jest.json",
+          ".jestrc",
+          ".jestrc.js",
+          ".jestrc.json",
+          "jest.teardown.js",
+          "jest-preset.json",
+          "jest-preset.js",
+          "jest-preset.cjs",
+          "jest-preset.mjs",
+          "jest.preset.js",
+          "jest.preset.mjs",
+          "jest.preset.cjs",
+          "jest.preset.json"
+        ]
+      },
+      {
+        "icon": "icons/fastlane.svg",
+        "fileNames": [
+          "fastfile",
+          "appfile",
+          "Fastfile",
+          "Appfile"
+        ]
+      },
+      {
+        "icon": "icons/helm.svg",
+        "fileNames": [
+          ".helmignore"
+        ]
+      },
+      {
+        "icon": "icons/wallaby.svg",
+        "fileNames": [
+          "wallaby.js",
+          "wallaby.conf.js"
+        ]
+      },
+      {
+        "icon": "icons/stencil.svg",
+        "fileNames": [
+          "stencil.config.js",
+          "stencil.config.ts"
+        ]
+      },
+      {
+        "icon": "icons/semantic-release_light.svg",
+        "fileNames": [
+          ".releaserc",
+          ".releaserc.json",
+          ".releaserc.jsonc",
+          ".releaserc.json5",
+          ".releaserc.yaml",
+          ".releaserc.yml",
+          ".releaserc.toml",
+          ".releaserc.js",
+          ".releaserc.mjs",
+          ".releaserc.cjs",
+          ".releaserc.ts",
+          ".releaserc.mts",
+          ".releaserc.cts",
+          "release.config.json",
+          "release.config.jsonc",
+          "release.config.json5",
+          "release.config.yaml",
+          "release.config.yml",
+          "release.config.toml",
+          "release.config.js",
+          "release.config.mjs",
+          "release.config.cjs",
+          "release.config.ts",
+          "release.config.mts",
+          "release.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/bitbucket.svg",
+        "fileNames": [
+          "bitbucket-pipelines.yaml",
+          "bitbucket-pipelines.yml"
+        ]
+      },
+      {
+        "icon": "icons/istanbul.svg",
+        "fileNames": [
+          ".nycrc",
+          ".nycrc.json",
+          ".nycrc.yaml",
+          ".nycrc.yml",
+          "nyc.config.js",
+          "nyc.config.cjs",
+          ".istanbul.yml"
+        ]
+      },
+      {
+        "icon": "icons/tailwindcss.svg",
+        "fileNames": [
+          "tailwind.js",
+          "tailwind.ts",
+          "tailwind.config.js",
+          "tailwind.config.cjs",
+          "tailwind.config.mjs",
+          "tailwind.config.ts",
+          "tailwind.config.cts",
+          "tailwind.config.mts"
+        ]
+      },
+      {
+        "icon": "icons/buildkite.svg",
+        "fileNames": [
+          "buildkite.yml",
+          "buildkite.yaml"
+        ]
+      },
+      {
+        "icon": "icons/netlify_light.svg",
+        "fileNames": [
+          "netlify.json",
+          "netlify.yml",
+          "netlify.yaml",
+          "netlify.toml"
+        ]
+      },
+      {
+        "icon": "icons/nest.svg",
+        "fileNames": [
+          "nest-cli.json",
+          ".nest-cli.json",
+          "nestconfig.json",
+          ".nestconfig.json"
+        ]
+      },
+      {
+        "icon": "icons/moon.svg",
+        "fileNames": [
+          "moon.yml"
+        ]
+      },
+      {
+        "icon": "icons/percy.svg",
+        "fileNames": [
+          ".percy.yml"
+        ]
+      },
+      {
+        "icon": "icons/gitpod.svg",
+        "fileNames": [
+          ".gitpod.yml"
+        ]
+      },
+      {
+        "icon": "icons/stackblitz.svg",
+        "fileNames": [
+          ".stackblitzrc"
+        ]
+      },
+      {
+        "icon": "icons/codeowners.svg",
+        "fileNames": [
+          "codeowners",
+          "OWNERS",
+          "owners"
+        ]
+      },
+      {
+        "icon": "icons/gcp.svg",
+        "fileNames": [
+          ".gcloudignore"
+        ]
+      },
+      {
+        "icon": "icons/amplify.svg",
+        "fileNames": [
+          "amplify.yml"
+        ]
+      },
+      {
+        "icon": "icons/husky.svg",
+        "fileNames": [
+          ".huskyrc",
+          ".huskyrc.json",
+          ".huskyrc.jsonc",
+          ".huskyrc.json5",
+          ".huskyrc.yaml",
+          ".huskyrc.yml",
+          ".huskyrc.toml",
+          ".huskyrc.js",
+          ".huskyrc.mjs",
+          ".huskyrc.cjs",
+          ".huskyrc.ts",
+          ".huskyrc.mts",
+          ".huskyrc.cts",
+          "husky.config.json",
+          "husky.config.jsonc",
+          "husky.config.json5",
+          "husky.config.yaml",
+          "husky.config.yml",
+          "husky.config.toml",
+          "husky.config.js",
+          "husky.config.mjs",
+          "husky.config.cjs",
+          "husky.config.ts",
+          "husky.config.mts",
+          "husky.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/tilt.svg",
+        "fileNames": [
+          "tiltfile"
+        ]
+      },
+      {
+        "icon": "icons/capacitor.svg",
+        "fileNames": [
+          "capacitor.config.json",
+          "capacitor.config.ts"
+        ]
+      },
+      {
+        "icon": "icons/adonis.svg",
+        "fileNames": [
+          ".adonisrc.json",
+          "ace"
+        ]
+      },
+      {
+        "icon": "icons/commitizen.svg",
+        "fileNames": [
+          ".czrc",
+          ".cz.json",
+          ".cz.toml",
+          ".cz.yaml",
+          ".cz.yml",
+          "cz.json",
+          "cz.toml",
+          "cz.yaml",
+          "cz.yml"
+        ]
+      },
+      {
+        "icon": "icons/commitlint.svg",
+        "fileNames": [
+          ".commitlintrc",
+          ".commitlintrc.json",
+          ".commitlintrc.jsonc",
+          ".commitlintrc.json5",
+          ".commitlintrc.yaml",
+          ".commitlintrc.yml",
+          ".commitlintrc.toml",
+          ".commitlintrc.js",
+          ".commitlintrc.mjs",
+          ".commitlintrc.cjs",
+          ".commitlintrc.ts",
+          ".commitlintrc.mts",
+          ".commitlintrc.cts",
+          "commitlint.config.json",
+          "commitlint.config.jsonc",
+          "commitlint.config.json5",
+          "commitlint.config.yaml",
+          "commitlint.config.yml",
+          "commitlint.config.toml",
+          "commitlint.config.js",
+          "commitlint.config.mjs",
+          "commitlint.config.cjs",
+          "commitlint.config.ts",
+          "commitlint.config.mts",
+          "commitlint.config.cts",
+          ".commitlint.yaml",
+          ".commitlint.yml"
+        ]
+      },
+      {
+        "icon": "icons/buck.svg",
+        "fileNames": [
+          ".buckconfig"
+        ]
+      },
+      {
+        "icon": "icons/nx.svg",
+        "fileNames": [
+          "nx.json",
+          ".nxignore"
+        ]
+      },
+      {
+        "icon": "icons/dune.svg",
+        "fileNames": [
+          "dune",
+          "dune-project",
+          "dune-workspace",
+          "dune-workspace.dev"
+        ]
+      },
+      {
+        "icon": "icons/roadmap.svg",
+        "fileNames": [
+          "roadmap.md",
+          "roadmap.txt",
+          "timeline.md",
+          "timeline.txt",
+          "milestones.md",
+          "milestones.txt"
+        ]
+      },
+      {
+        "icon": "icons/stryker.svg",
+        "fileNames": [
+          "stryker.conf.json",
+          "stryker.conf.js",
+          "stryker.conf.cjs",
+          "stryker.conf.mjs",
+          ".stryker.conf.json",
+          ".stryker.conf.js",
+          ".stryker.conf.cjs",
+          ".stryker.conf.mjs",
+          "stryker.config.json",
+          "stryker.config.js",
+          "stryker.config.mjs",
+          "stryker.config.cjs",
+          ".stryker.config.json",
+          ".stryker.config.js",
+          ".stryker.config.mjs",
+          ".stryker.config.cjs"
+        ]
+      },
+      {
+        "icon": "icons/modernizr.svg",
+        "fileNames": [
+          ".modernizrrc",
+          ".modernizrrc.js",
+          ".modernizrrc.json"
+        ]
+      },
+      {
+        "icon": "icons/slug.svg",
+        "fileNames": [
+          ".slugignore"
+        ]
+      },
+      {
+        "icon": "icons/stitches_light.svg",
+        "fileNames": [
+          "stitches.config.js",
+          "stitches.config.ts"
+        ]
+      },
+      {
+        "icon": "icons/replit.svg",
+        "fileNames": [
+          ".replit"
+        ]
+      },
+      {
+        "icon": "icons/snowpack_light.svg",
+        "fileNames": [
+          "snowpack.config.js",
+          "snowpack.config.cjs",
+          "snowpack.config.mjs",
+          "snowpack.config.ts",
+          "snowpack.config.cts",
+          "snowpack.config.mts",
+          "snowpack.deps.json",
+          "snowpack.config.json"
+        ]
+      },
+      {
+        "icon": "icons/quasar.svg",
+        "fileNames": [
+          "quasar.conf.js",
+          "quasar.config.js",
+          "quasar.conf.ts",
+          "quasar.config.ts",
+          "quasar.config.cjs"
+        ]
+      },
+      {
+        "icon": "icons/dependabot.svg",
+        "fileNames": [
+          "dependabot.yml",
+          "dependabot.yaml"
+        ]
+      },
+      {
+        "icon": "icons/vite.svg",
+        "fileNames": [
+          "vite.config.js",
+          "vite.config.mjs",
+          "vite.config.cjs",
+          "vite.config.ts",
+          "vite.config.mts",
+          "vite.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/vitest.svg",
+        "fileNames": [
+          "vitest.workspace.js",
+          "vitest.workspace.mjs",
+          "vitest.workspace.cjs",
+          "vitest.workspace.ts",
+          "vitest.workspace.mts",
+          "vitest.workspace.cts",
+          "vitest.config.js",
+          "vitest.config.mjs",
+          "vitest.config.cjs",
+          "vitest.config.ts",
+          "vitest.config.mts",
+          "vitest.config.cts",
+          "vitest.unit.config.js",
+          "vitest.unit.config.mjs",
+          "vitest.unit.config.cjs",
+          "vitest.unit.config.ts",
+          "vitest.unit.config.mts",
+          "vitest.unit.config.cts",
+          "vitest.e2e.config.js",
+          "vitest.e2e.config.mjs",
+          "vitest.e2e.config.cjs",
+          "vitest.e2e.config.ts",
+          "vitest.e2e.config.mts",
+          "vitest.e2e.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/velite.svg",
+        "fileNames": [
+          "velite.config.js",
+          "velite.config.mjs",
+          "velite.config.cjs",
+          "velite.config.ts",
+          "velite.config.mts",
+          "velite.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/rolldown.svg",
+        "fileNames": [
+          "rolldown.config.js",
+          "rolldown.config.mjs",
+          "rolldown.config.cjs",
+          "rolldown.config.ts",
+          "rolldown.config.mts",
+          "rolldown.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/lerna.svg",
+        "fileNames": [
+          "lerna.json"
+        ]
+      },
+      {
+        "icon": "icons/textlint.svg",
+        "fileNames": [
+          ".textlintrc",
+          ".textlintrc.js",
+          ".textlintrc.cjs",
+          ".textlintrc.json",
+          ".textlintrc.yml",
+          ".textlintrc.yaml",
+          ".textlintignore"
+        ]
+      },
+      {
+        "icon": "icons/sentry.svg",
+        "fileNames": [
+          "sentry.client.config.js",
+          "sentry.client.config.mjs",
+          "sentry.client.config.cjs",
+          "sentry.client.config.ts",
+          "sentry.client.config.mts",
+          "sentry.client.config.cts",
+          "sentry.server.config.js",
+          "sentry.server.config.mjs",
+          "sentry.server.config.cjs",
+          "sentry.server.config.ts",
+          "sentry.server.config.mts",
+          "sentry.server.config.cts",
+          "sentry.edge.config.js",
+          "sentry.edge.config.mjs",
+          "sentry.edge.config.cjs",
+          "sentry.edge.config.ts",
+          "sentry.edge.config.mts",
+          "sentry.edge.config.cts",
+          ".sentryclirc",
+          ".env.sentry-build-plugin"
+        ]
+      },
+      {
+        "icon": "icons/contentlayer.svg",
+        "fileNames": [
+          "contentlayer.config.js",
+          "contentlayer.config.mjs",
+          "contentlayer.config.cjs",
+          "contentlayer.config.ts",
+          "contentlayer.config.mts",
+          "contentlayer.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/phpunit.svg",
+        "fileNames": [
+          ".phpunit.result.cache",
+          ".phpunit-watcher.yml",
+          "phpunit.xml",
+          "phpunit.xml.dist",
+          "phpunit-watcher.yml",
+          "phpunit-watcher.yml.dist"
+        ]
+      },
+      {
+        "icon": "icons/php-cs-fixer.svg",
+        "fileNames": [
+          ".php_cs",
+          ".php_cs.dist",
+          ".php_cs.php",
+          ".php_cs.dist.php",
+          ".php-cs-fixer.php",
+          ".php-cs-fixer.dist.php"
+        ]
+      },
+      {
+        "icon": "icons/robots.svg",
+        "fileNames": [
+          "robots.txt"
+        ]
+      },
+      {
+        "icon": "icons/maven.svg",
+        "fileNames": [
+          "maven.config",
+          "jvm.config",
+          "pom.xml"
+        ]
+      },
+      {
+        "icon": "icons/serverless.svg",
+        "fileNames": [
+          "serverless.yml",
+          "serverless.yaml",
+          "serverless.json",
+          "serverless.js",
+          "serverless.ts"
+        ]
+      },
+      {
+        "icon": "icons/supabase.svg",
+        "fileNames": [
+          "supabase.js",
+          "supabase.ts",
+          "supabase.py"
+        ]
+      },
+      {
+        "icon": "icons/ember.svg",
+        "fileNames": [
+          ".ember-cli",
+          ".ember-cli.js",
+          "ember-cli-builds.js"
+        ]
+      },
+      {
+        "icon": "icons/poetry.svg",
+        "fileNames": [
+          "poetry.lock"
+        ]
+      },
+      {
+        "icon": "icons/parcel.svg",
+        "fileNames": [
+          ".parcelrc"
+        ]
+      },
+      {
+        "icon": "icons/astyle.svg",
+        "fileNames": [
+          ".astylerc"
+        ]
+      },
+      {
+        "icon": "icons/lighthouse.svg",
+        "fileNames": [
+          ".lighthouserc.js",
+          "lighthouserc.js",
+          ".lighthouserc.cjs",
+          "lighthouserc.cjs",
+          ".lighthouserc.json",
+          "lighthouserc.json",
+          ".lighthouserc.yml",
+          "lighthouserc.yml",
+          ".lighthouserc.yaml",
+          "lighthouserc.yaml"
+        ]
+      },
+      {
+        "icon": "icons/svgr.svg",
+        "fileNames": [
+          ".svgrrc",
+          ".svgrrc.json",
+          ".svgrrc.jsonc",
+          ".svgrrc.json5",
+          ".svgrrc.yaml",
+          ".svgrrc.yml",
+          ".svgrrc.toml",
+          ".svgrrc.js",
+          ".svgrrc.mjs",
+          ".svgrrc.cjs",
+          ".svgrrc.ts",
+          ".svgrrc.mts",
+          ".svgrrc.cts",
+          "svgr.config.json",
+          "svgr.config.jsonc",
+          "svgr.config.json5",
+          "svgr.config.yaml",
+          "svgr.config.yml",
+          "svgr.config.toml",
+          "svgr.config.js",
+          "svgr.config.mjs",
+          "svgr.config.cjs",
+          "svgr.config.ts",
+          "svgr.config.mts",
+          "svgr.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/rome.svg",
+        "fileNames": [
+          "rome.json"
+        ]
+      },
+      {
+        "icon": "icons/cypress.svg",
+        "fileNames": [
+          "cypress.config.js",
+          "cypress.config.mjs",
+          "cypress.config.cjs",
+          "cypress.config.ts",
+          "cypress.config.mts",
+          "cypress.config.cts",
+          "cypress.json",
+          "cypress.env.json"
+        ]
+      },
+      {
+        "icon": "icons/plop.svg",
+        "fileNames": [
+          "plopfile.js",
+          "plopfile.cjs",
+          "plopfile.mjs",
+          "plopfile.ts"
+        ]
+      },
+      {
+        "icon": "icons/tobimake.svg",
+        "fileNames": [
+          ".tobimake"
+        ]
+      },
+      {
+        "icon": "icons/pnpm_light.svg",
+        "fileNames": [
+          "pnpm-lock.yaml",
+          "pnpm-workspace.yaml",
+          ".pnpmfile.cjs"
+        ]
+      },
+      {
+        "icon": "icons/gridsome.svg",
+        "fileNames": [
+          "gridsome.config.js",
+          "gridsome.server.js"
+        ]
+      },
+      {
+        "icon": "icons/caddy.svg",
+        "fileNames": [
+          "Caddyfile",
+          "caddyfile"
+        ]
+      },
+      {
+        "icon": "icons/bun_light.svg",
+        "fileNames": [
+          "bun.lockb",
+          "bunfig.toml",
+          ".bun-version",
+          "bun.lock"
+        ]
+      },
+      {
+        "icon": "icons/nano-staged_light.svg",
+        "fileNames": [
+          ".nano-staged.js",
+          "nano-staged.js",
+          ".nano-staged.cjs",
+          "nano-staged.cjs",
+          ".nano-staged.mjs",
+          "nano-staged.mjs",
+          ".nano-staged.json",
+          "nano-staged.json",
+          ".nanostagedrc"
+        ]
+      },
+      {
+        "icon": "icons/knip.svg",
+        "fileNames": [
+          "knip.json",
+          "knip.jsonc",
+          ".knip.json",
+          ".knip.jsonc",
+          "knip.ts",
+          "knip.js",
+          "knip.config.ts",
+          "knip.config.js"
+        ]
+      },
+      {
+        "icon": "icons/craco.svg",
+        "fileNames": [
+          ".cracorc",
+          ".cracorc.json",
+          ".cracorc.jsonc",
+          ".cracorc.json5",
+          ".cracorc.yaml",
+          ".cracorc.yml",
+          ".cracorc.toml",
+          ".cracorc.js",
+          ".cracorc.mjs",
+          ".cracorc.cjs",
+          ".cracorc.ts",
+          ".cracorc.mts",
+          ".cracorc.cts",
+          "craco.config.json",
+          "craco.config.jsonc",
+          "craco.config.json5",
+          "craco.config.yaml",
+          "craco.config.yml",
+          "craco.config.toml",
+          "craco.config.js",
+          "craco.config.mjs",
+          "craco.config.cjs",
+          "craco.config.ts",
+          "craco.config.mts",
+          "craco.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/mercurial.svg",
+        "fileNames": [
+          ".hg",
+          ".hgignore",
+          ".hgflow",
+          ".hgtags",
+          ".hgrc",
+          "hgrc",
+          "mercurial.ini"
+        ]
+      },
+      {
+        "icon": "icons/deno_light.svg",
+        "fileNames": [
+          "deno.json",
+          "deno.jsonc",
+          "deno.lock"
+        ]
+      },
+      {
+        "icon": "icons/plastic.svg",
+        "fileNames": [
+          "plastic.branchexplorer",
+          "plastic.selector",
+          "plastic.wktree",
+          "plastic.workspace",
+          "plastic.workspaces"
+        ]
+      },
+      {
+        "icon": "icons/unocss.svg",
+        "fileNames": [
+          "uno.config.js",
+          "uno.config.mjs",
+          "uno.config.ts",
+          "uno.config.mts",
+          "unocss.config.js",
+          "unocss.config.mjs",
+          "unocss.config.ts",
+          "unocss.config.mts"
+        ]
+      },
+      {
+        "icon": "icons/ifanr-cloud.svg",
+        "fileNames": [
+          ".mincloudrc",
+          ".qa-mincloudrc"
+        ]
+      },
+      {
+        "icon": "icons/concourse.svg",
+        "fileNames": [
+          "concourse.yml"
+        ]
+      },
+      {
+        "icon": "icons/syncpack.svg",
+        "fileNames": [
+          ".syncpackrc",
+          ".syncpackrc.json",
+          ".syncpackrc.jsonc",
+          ".syncpackrc.json5",
+          ".syncpackrc.yaml",
+          ".syncpackrc.yml",
+          ".syncpackrc.toml",
+          ".syncpackrc.js",
+          ".syncpackrc.mjs",
+          ".syncpackrc.cjs",
+          ".syncpackrc.ts",
+          ".syncpackrc.mts",
+          ".syncpackrc.cts",
+          "syncpack.config.json",
+          "syncpack.config.jsonc",
+          "syncpack.config.json5",
+          "syncpack.config.yaml",
+          "syncpack.config.yml",
+          "syncpack.config.toml",
+          "syncpack.config.js",
+          "syncpack.config.mjs",
+          "syncpack.config.cjs",
+          "syncpack.config.ts",
+          "syncpack.config.mts",
+          "syncpack.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/werf.svg",
+        "fileNames": [
+          "werf.yaml",
+          "werf.yml",
+          "werf-giterminism.yaml",
+          "werf-giterminism.yml",
+          "werf-includes.lock",
+          "werf-includes.yaml",
+          "werf-includes.yml"
+        ]
+      },
+      {
+        "icon": "icons/wally.svg",
+        "fileNames": [
+          "wally.toml"
+        ]
+      },
+      {
+        "icon": "icons/panda.svg",
+        "fileNames": [
+          "panda.config.js",
+          "panda.config.mjs",
+          "panda.config.cjs",
+          "panda.config.ts",
+          "panda.config.mts",
+          "panda.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/biome.svg",
+        "fileNames": [
+          "biome.json",
+          "biome.jsonc",
+          ".biome.json",
+          ".biome.jsonc"
+        ]
+      },
+      {
+        "icon": "icons/esbuild.svg",
+        "fileNames": [
+          "esbuild.js",
+          "esbuild.mjs",
+          "esbuild.cjs",
+          "esbuild.ts",
+          "esbuild.mts",
+          "esbuild.cts",
+          "esbuild.config.js",
+          "esbuild.config.mjs",
+          "esbuild.config.cjs",
+          "esbuild.config.ts",
+          "esbuild.config.mts",
+          "esbuild.config.cts",
+          "esbuild.dev.js",
+          "esbuild.dev.mjs",
+          "esbuild.dev.cjs",
+          "esbuild.dev.ts",
+          "esbuild.dev.mts",
+          "esbuild.dev.cts",
+          "esbuild.stage.js",
+          "esbuild.stage.mjs",
+          "esbuild.stage.cjs",
+          "esbuild.stage.ts",
+          "esbuild.stage.mts",
+          "esbuild.stage.cts",
+          "esbuild.prod.js",
+          "esbuild.prod.mjs",
+          "esbuild.prod.cjs",
+          "esbuild.prod.ts",
+          "esbuild.prod.mts",
+          "esbuild.prod.cts",
+          "esbuild.test.js",
+          "esbuild.test.mjs",
+          "esbuild.test.cjs",
+          "esbuild.test.ts",
+          "esbuild.test.mts",
+          "esbuild.test.cts"
+        ]
+      },
+      {
+        "icon": "icons/drizzle.svg",
+        "fileNames": [
+          "drizzle.config.ts",
+          "drizzle.config.dev.ts",
+          "drizzle.config.prod.ts",
+          "drizzle.config.js",
+          "drizzle.config.dev.js",
+          "drizzle.config.prod.js",
+          "drizzle.config.json",
+          "drizzle.config.dev.json",
+          "drizzle.config.prod.json"
+        ]
+      },
+      {
+        "icon": "icons/puppeteer.svg",
+        "fileNames": [
+          ".puppeteerrc",
+          ".puppeteerrc.json",
+          ".puppeteerrc.jsonc",
+          ".puppeteerrc.json5",
+          ".puppeteerrc.yaml",
+          ".puppeteerrc.yml",
+          ".puppeteerrc.toml",
+          ".puppeteerrc.js",
+          ".puppeteerrc.mjs",
+          ".puppeteerrc.cjs",
+          ".puppeteerrc.ts",
+          ".puppeteerrc.mts",
+          ".puppeteerrc.cts",
+          "puppeteer.config.json",
+          "puppeteer.config.jsonc",
+          "puppeteer.config.json5",
+          "puppeteer.config.yaml",
+          "puppeteer.config.yml",
+          "puppeteer.config.toml",
+          "puppeteer.config.js",
+          "puppeteer.config.mjs",
+          "puppeteer.config.cjs",
+          "puppeteer.config.ts",
+          "puppeteer.config.mts",
+          "puppeteer.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/kubernetes.svg",
+        "fileNames": [
+          "k8s.yml",
+          "k8s.yaml",
+          "kubernetes.yml",
+          "kubernetes.yaml",
+          ".k8s.yml",
+          ".k8s.yaml"
+        ]
+      },
+      {
+        "icon": "icons/phpstan.svg",
+        "fileNames": [
+          "phpstan.neon",
+          "phpstan.neon.dist",
+          "phpstan.dist.neon"
+        ]
+      },
+      {
+        "icon": "icons/screwdriver.svg",
+        "fileNames": [
+          "screwdriver.yaml",
+          "screwdriver.yml"
+        ]
+      },
+      {
+        "icon": "icons/snapcraft.svg",
+        "fileNames": [
+          "snapcraft.yaml",
+          "snapcraft.yml"
+        ]
+      },
+      {
+        "icon": "icons/clangd.svg",
+        "fileNames": [
+          ".clangd"
+        ]
+      },
+      {
+        "icon": "icons/markdownlint.svg",
+        "fileNames": [
+          ".markdownlint.json",
+          ".markdownlint.jsonc",
+          ".markdownlint.yaml",
+          ".markdownlint.yml",
+          ".markdownlint-cli2.jsonc",
+          ".markdownlint-cli2.yaml",
+          ".markdownlint-cli2.cjs",
+          ".markdownlint-cli2.mjs",
+          ".markdownlintignore"
+        ]
+      },
+      {
+        "icon": "icons/trigger.svg",
+        "fileNames": [
+          "trigger.config.js",
+          "trigger.config.mjs",
+          "trigger.config.cjs",
+          "trigger.config.ts",
+          "trigger.config.mts",
+          "trigger.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/deepsource.svg",
+        "fileNames": [
+          ".deepsource.toml"
+        ]
+      },
+      {
+        "icon": "icons/jsr_light.svg",
+        "fileNames": [
+          "jsr.json",
+          "jsr.jsonc"
+        ]
+      },
+      {
+        "icon": "icons/coderabbit-ai.svg",
+        "fileNames": [
+          ".coderabbit.yml",
+          ".coderabbit.yaml"
+        ]
+      },
+      {
+        "icon": "icons/gemini-ai.svg",
+        "fileNames": [
+          ".aiexclude",
+          "GEMINI.md",
+          "gemini.md"
+        ]
+      },
+      {
+        "icon": "icons/taze.svg",
+        "fileNames": [
+          "taze.config.js",
+          "taze.config.mjs",
+          "taze.config.cjs",
+          "taze.config.ts",
+          "taze.config.mts",
+          "taze.config.cts",
+          ".tazerc",
+          ".tazerc.json"
+        ]
+      },
+      {
+        "icon": "icons/wxt.svg",
+        "fileNames": [
+          "wxt.config.js",
+          "wxt.config.mjs",
+          "wxt.config.cjs",
+          "wxt.config.ts",
+          "wxt.config.mts",
+          "wxt.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/lefthook.svg",
+        "fileNames": [
+          ".lefthook-local.json",
+          ".lefthook-local.toml",
+          ".lefthook-local.yaml",
+          ".lefthook-local.yml",
+          ".lefthook.json",
+          ".lefthook.toml",
+          ".lefthook.yaml",
+          ".lefthook.yml",
+          ".lefthookrc",
+          "lefthook-local.json",
+          "lefthook-local.toml",
+          "lefthook-local.yaml",
+          "lefthook-local.yml",
+          "lefthook.json",
+          "lefthook.toml",
+          "lefthook.yaml",
+          "lefthook.yml",
+          "lefthookrc"
+        ]
+      },
+      {
+        "icon": "icons/label.svg",
+        "fileNames": [
+          "tags"
+        ]
+      },
+      {
+        "icon": "icons/copilot_light.svg",
+        "fileNames": [
+          "copilot-instructions.md",
+          ".copilotignore"
+        ]
+      },
+      {
+        "icon": "icons/pre-commit.svg",
+        "fileNames": [
+          ".pre-commit-config.yaml",
+          ".pre-commit-hooks.yaml"
+        ]
+      },
+      {
+        "icon": "icons/lintstaged.svg",
+        "fileNames": [
+          ".lintstagedrc",
+          ".lintstagedrc.json",
+          ".lintstagedrc.yaml",
+          ".lintstagedrc.yml",
+          ".lintstagedrc.mjs",
+          ".lintstagedrc.cjs",
+          "lint-staged.config.ts",
+          "lint-staged.config.mjs",
+          "lint-staged.config.cjs",
+          "lint-staged.config.js",
+          ".lintstagedrc.js"
+        ]
+      },
+      {
+        "icon": "icons/histoire.svg",
+        "fileNames": [
+          "histoire.config.js",
+          "histoire.config.mjs",
+          "histoire.config.cjs",
+          "histoire.config.ts",
+          "histoire.config.mts",
+          "histoire.config.cts",
+          ".histoire.js",
+          ".histoire.mjs",
+          ".histoire.cjs",
+          ".histoire.ts",
+          ".histoire.mts",
+          ".histoire.cts"
+        ]
+      },
+      {
+        "icon": "icons/installation.svg",
+        "fileNames": [
+          "install",
+          "installation",
+          "INSTALL"
+        ]
+      },
+      {
+        "icon": "icons/minecraft-fabric.svg",
+        "fileNames": [
+          "fabric.mod.json"
+        ]
+      },
+      {
+        "icon": "icons/umi.svg",
+        "fileNames": [
+          ".umirc.js",
+          ".umirc.mjs",
+          ".umirc.cjs",
+          ".umirc.ts",
+          ".umirc.mts",
+          ".umirc.cts"
+        ]
+      },
+      {
+        "icon": "icons/pm2-ecosystem.svg",
+        "fileNames": [
+          "ecosystem.config.js",
+          "ecosystem.config.mjs",
+          "ecosystem.config.cjs",
+          "ecosystem.config.ts",
+          "ecosystem.config.mts",
+          "ecosystem.config.cts"
+        ]
+      },
+      {
+        "icon": "icons/hosts_light.svg",
+        "fileNames": [
+          "hosts"
+        ]
+      },
+      {
+        "icon": "icons/citation.svg",
+        "fileNames": [
+          "citation.cff"
+        ]
+      },
+      {
+        "icon": "icons/xmake.svg",
+        "fileNames": [
+          "xmake.lua",
+          "xmake"
+        ]
+      },
+      {
+        "icon": "icons/wrangler.svg",
+        "fileNames": [
+          "wrangler.toml",
+          "wrangler.json",
+          "wrangler.jsonc",
+          ".wranglerignore"
+        ]
+      },
+      {
+        "icon": "icons/cline.svg",
+        "fileNames": [
+          ".clinerules"
+        ]
+      },
+      {
+        "icon": "icons/packship.svg",
+        "fileNames": [
+          ".packshiprc",
+          ".packshiprc.json",
+          ".packshiprc.js",
+          ".packshiprc.ts",
+          "packship.config.js",
+          "packship.config.ts",
+          "packship.config.mjs",
+          "packship.config.mts",
+          "packship.config.json"
+        ]
+      },
+      {
+        "icon": "icons/hadolint.svg",
+        "fileNames": [
+          ".hadolint.yaml",
+          ".hadolint.yml",
+          "hadolint.yaml",
+          "hadolint.yml"
+        ]
+      },
+      {
+        "icon": "icons/tsdoc.svg",
+        "fileNames": [
+          "tsdoc.json"
+        ]
+      },
+      {
+        "icon": "icons/oxc.svg",
+        "fileNames": [
+          ".oxlintrc.json",
+          ".oxlintrc.jsonc",
+          ".oxfmtrc.json",
+          ".oxfmtrc.jsonc",
+          "oxlint.config.ts",
+          "oxfmt.config.ts"
+        ]
+      },
+      {
+        "icon": "icons/claude.svg",
+        "fileNames": [
+          "CLAUDE.md",
+          "CLAUDE.local.md",
+          "claude.md",
+          "claude.local.md"
+        ]
+      },
+      {
+        "icon": "icons/cursor_light.svg",
+        "fileNames": [
+          ".cursorignore",
+          ".cursorindexingignore",
+          ".cursorrules",
+          ".cursor",
+          ".cursor.json",
+          ".cursorrc"
+        ]
+      },
+      {
+        "icon": "icons/metro.svg",
+        "fileNames": [
+          "metro.config.js",
+          "metro.config.cjs",
+          "metro.config.mjs",
+          "metro.config.json",
+          "metro.config.ts",
+          "metro.config.cts",
+          "metro.config.mts"
+        ]
+      },
+      {
+        "icon": "icons/bashly-settings_light.svg",
+        "fileNames": [
+          "bashly-settings.yaml",
+          "bashly-settings.yml"
+        ]
+      },
+      {
+        "icon": "icons/google.svg",
+        "fileNames": [
+          "google-services.json",
+          "GoogleService-Info.plist",
+          "googleservice-info.plist"
+        ]
+      },
+      {
+        "icon": "icons/shellcheck_light.svg",
+        "fileNames": [
+          ".shellcheckrc",
+          "shellcheckrc"
+        ]
+      },
+      {
+        "icon": "icons/warp_light.svg",
+        "fileNames": [
+          "warp.md"
+        ]
+      },
+      {
+        "icon": "icons/tsdown.svg",
+        "fileNames": [
+          "tsdown.config.ts",
+          "tsdown.config.mts",
+          "tsdown.config.cts",
+          "tsdown.config.js",
+          "tsdown.config.mjs",
+          "tsdown.config.cjs",
+          "tsdown.config.json",
+          "tsdown.config"
+        ]
+      },
+      {
+        "icon": "icons/appwrite.svg",
+        "fileNames": [
+          "appwrite.json",
+          "appwrite.js",
+          "appwrite.ts"
+        ]
+      },
+      {
+        "icon": "icons/expo_light.svg",
+        "fileNames": [
+          "eas.json",
+          ".easignore"
+        ]
+      },
+      {
+        "icon": "icons/agent.svg",
+        "fileNames": [
+          "agents.md",
+          "AGENTS.md"
+        ]
+      },
+      {
+        "icon": "icons/zizmor.svg",
+        "fileNames": [
+          "zizmor.yml",
+          "zizmor.yaml"
+        ]
+      },
+      {
+        "icon": "icons/dependencies-update.svg",
+        "fileNames": [
+          ".ncurc.json",
+          ".ncurc.yml",
+          ".ncurc.js"
+        ]
+      }
+    ]
+  }
+}
