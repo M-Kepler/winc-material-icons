@@ -1,0 +1,85 @@
+name: Sync Material Icons
+
+on:
+  schedule:
+    - cron: "27 2 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Rebuild and check without pushing or opening a PR
+        type: boolean
+        default: true
+        required: true
+
+concurrency:
+  group: material-icons-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    if: github.repository == 'M-Kepler/winc-material-icons' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check stable VSIX and rebuild file icons
+        id: icons
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [[ "$DRY_RUN" == true ]]; then
+            python3 .github/scripts/sync_icons.py --verify
+          else
+            python3 .github/scripts/sync_icons.py
+          fi
+          if [[ -n "$(git status --porcelain -- README.md upstream-version.txt plugins/material-icons)" ]]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Check and pack with Winc 0.4.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          package=Winc-0.4.0-linux-x64.deb
+          gh release download v0.4.0 -R DEEIX-AI/Winc -p "$package" -D "$RUNNER_TEMP"
+          echo "b41f2f9d15b7cf090285f8a7755f0ee30917716e0a0eb7cd38a6a937068a4834  $RUNNER_TEMP/$package" | sha256sum -c -
+          dpkg-deb -x "$RUNNER_TEMP/$package" "$RUNNER_TEMP/winc"
+          "$RUNNER_TEMP/winc/usr/bin/winc" plugin check plugins/material-icons
+          "$RUNNER_TEMP/winc/usr/bin/winc" plugin pack plugins/material-icons -o "$RUNNER_TEMP/material-icons.zip"
+
+      - name: Publish checked plugin to main
+        if: "!inputs.dry_run && steps.icons.outputs.changed == 'true'"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md upstream-version.txt plugins/material-icons
+          git diff --cached --check
+          git commit -m "chore(icons): 同步 Material Icon Theme $(cat upstream-version.txt)"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
+
+      - name: Preview registry status
+        if: inputs.dry_run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --stat
+          python3 -B .github/scripts/register.py --dry-run
+
+      - name: Submit or retry Winc registry PR
+        if: "!inputs.dry_run"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WINC_REGISTRY_TOKEN: ${{ secrets.WINC_REGISTRY_TOKEN }}
+        run: python3 -B .github/scripts/register.py
