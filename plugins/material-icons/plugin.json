@@ -3,7 +3,7 @@
   "type": "declarative",
   "id": "m-kepler.material-icons",
   "name": "Material File Icons for Winc",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "winc": ">=0.4.0",
   "license": "MIT",
   "categories": [
@@ -110,7 +110,6 @@
           ".jscsrc",
           ".jshintrc",
           "composer.lock",
-          ".jsbeautifyrc",
           ".esformatter",
           "cdp.pid",
           ".whitesource"
@@ -1524,6 +1523,12 @@
         ]
       },
       {
+        "icon": "icons/umlet.svg",
+        "extensions": [
+          "uxf"
+        ]
+      },
+      {
         "icon": "icons/raml.svg",
         "extensions": [
           "raml"
@@ -2510,7 +2515,8 @@
           "po",
           "mo",
           "lang",
-          "xlf"
+          "xlf",
+          "xcstrings"
         ]
       },
       {
@@ -3916,6 +3922,19 @@
         ]
       },
       {
+        "icon": "icons/mediawiki.svg",
+        "extensions": [
+          "mediawiki",
+          "wikitext"
+        ]
+      },
+      {
+        "icon": "icons/blood.svg",
+        "extensions": [
+          "blood"
+        ]
+      },
+      {
         "icon": "icons/just.svg",
         "fileNames": [
           "justfile",
@@ -5063,9 +5082,12 @@
         "fileNames": [
           ".renovaterc",
           ".renovaterc.json",
+          ".renovaterc.json5",
+          ".renovaterc.jsonc",
           "renovate-config.json",
           "renovate.json",
-          "renovate.json5"
+          "renovate.json5",
+          "renovate.jsonc"
         ]
       },
       {
@@ -6391,6 +6413,12 @@
         ]
       },
       {
+        "icon": "icons/cloudflare.svg",
+        "fileNames": [
+          "cloudflare.config.ts"
+        ]
+      },
+      {
         "icon": "icons/wrangler.svg",
         "fileNames": [
           "wrangler.toml",
@@ -6545,6 +6573,13 @@
         "fileNames": [
           "zizmor.yml",
           "zizmor.yaml"
+        ]
+      },
+      {
+        "icon": "icons/js-beautify.svg",
+        "fileNames": [
+          ".jsbeautifyrc",
+          "jsbeautifyrc"
         ]
       },
       {

@@ -1,6 +1,6 @@
 # Material File Icons for Winc
 
-This community plugin adds 585 SVG file icons to Winc 0.4.0 or newer. It matches 1,389 extensions and 2,082 exact file names, including `go.mod`, `Dockerfile`, `README.md` and `AGENTS.md`. It has no executable code, external tools or permission requests.
+This community plugin adds 590 SVG file icons to Winc 0.4.0 or newer. It matches 1,394 extensions and 2,087 exact file names, including `go.mod`, `Dockerfile`, `README.md` and `AGENTS.md`. It has no executable code, external tools or permission requests.
 
 ## Installation
 
@@ -14,4 +14,4 @@ Winc matches exact file names before extensions. This port includes common capit
 
 ## Credits
 
-Unofficial adaptation of [Material Icon Theme 5.41.0](https://github.com/material-extensions/vscode-material-icon-theme/tree/v5.41.0) by Material Extensions, distributed under the [MIT license](LICENSE). The Grunt and Travis SVG paths use reduced coordinate precision to fit Winc's icon size limit. This plugin is not affiliated with or endorsed by Material Extensions or Winc.
+Unofficial adaptation of [Material Icon Theme 5.42.0](https://github.com/material-extensions/vscode-material-icon-theme/tree/v5.42.0) by Material Extensions, distributed under the [MIT license](LICENSE). The Grunt and Travis SVG paths use reduced coordinate precision to fit Winc's icon size limit. This plugin is not affiliated with or endorsed by Material Extensions or Winc.

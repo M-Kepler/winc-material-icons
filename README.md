@@ -1,6 +1,6 @@
 # Material File Icons for Winc
 
-An unofficial, declarative port of [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme/tree/v5.41.0) for Winc 0.4.0 and later.
+An unofficial, declarative port of [Material Icon Theme](https://github.com/material-extensions/vscode-material-icon-theme/tree/v5.42.0) for Winc 0.4.0 and later.
 
 See the [plugin guide](plugins/material-icons/README.md) or [中文说明](plugins/material-icons/README.zh-CN.md) for installation, coverage and limitations.
 
